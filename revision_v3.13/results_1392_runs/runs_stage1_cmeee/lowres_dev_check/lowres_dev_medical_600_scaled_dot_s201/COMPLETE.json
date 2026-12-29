@@ -1,0 +1,12 @@
+{
+  "id": "lowres_dev_medical_600_scaled_dot_s201",
+  "done_at": "2026-12-07 23:15:04",
+  "best_epoch": 18,
+  "tau_star": 0.55,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "fb0c0a89d6947c988730bdee87fb4a37f132d2263ff93bee9f9cc268667e0f57",
+  "job_fingerprint": "f8466e21e688e9e73a15a2a2faa155cb66a8e9432351b81a871f91b644eaa3f0",
+  "result_sha256": "893d3377f020c74c20f6fb2e3ade7632c52b74db083938ca306d5c1d86b35266"
+}

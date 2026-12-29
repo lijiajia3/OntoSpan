@@ -1,0 +1,12 @@
+{
+  "id": "exp2_tcm_600_implicit_s7",
+  "done_at": "2026-12-16 06:52:14",
+  "best_epoch": 13,
+  "tau_star": 0.4,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "5c2a2543bef1f9c8bdcc3fb6c1f84a2c52c88d537df45967ff55fc9842a0bd27",
+  "job_fingerprint": "afd64b6ed6705c72cd705903599cbc4b55814b1821acfd26eca742881b2937f2",
+  "result_sha256": "949d574bbabd799ec01cdc15a58613f34a8a4025ab0ed27ddf51727e92f9569a"
+}

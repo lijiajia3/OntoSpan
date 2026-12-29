@@ -1,0 +1,12 @@
+{
+  "id": "exp2_tcm_600_explicit_s8",
+  "done_at": "2026-12-16 07:47:29",
+  "best_epoch": 18,
+  "tau_star": 0.45,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "89290fd570295be87569b2cb2f178f8c44278cd0b49f5260fdc84a73d57debfd",
+  "job_fingerprint": "e2e584ea35b857b8b6c89e7d4ffdb6a6a7cb2142ae323679fdc1de93a21a71af",
+  "result_sha256": "1da86e688e64390f69911844d6482cc28ea42d32a88f6f3351374daf1063a540"
+}

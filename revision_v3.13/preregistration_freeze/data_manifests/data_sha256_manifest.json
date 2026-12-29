@@ -1,0 +1,11 @@
+{
+  "data/law/train.jsonl": "9aa4eba5514f4aa4ede21070cc900f0ac991d02b23497f4904a1fb682b9815b2",
+  "data/law/dev.jsonl": "a71883e42f7e82c0ae82840c95d15a633367222cfcb3574b28106ecc55614ff9",
+  "data/law/test.jsonl": "6434af6e06a721283c356aa9177531779d8ade8b821d51d1379bf9dbf2b2deb5",
+  "data/medical/train.jsonl": "8040cc4d6dca55607ad7965fef819228183debbb14dcbbba7b7810b71c4693de",
+  "data/medical/dev.jsonl": "4ccdbbaf2ea33ff763b250d2f4dd1cdca322659b725f4611cb95ba4cd7ef7262",
+  "data/medical/test.jsonl": "ea1349129dc09f2059c4ce2194c389c75a39543a28ca3927d0472c4aea0c78a1",
+  "data/tcm/train.jsonl": "f90fdd10c7e27ae0dbf3465c2700c0eaa0c7ca60f625d0dace0bea3f1c2d0341",
+  "data/tcm/dev.jsonl": "6e313db909681ce7f90dc473ae76712b2de5608144da89ad2d064f8a148b1231",
+  "data/tcm/test.jsonl": "be7b0cc81246215cc9aa1375753c6502a5dd97f0b346fdea8733445f5867de5b"
+}

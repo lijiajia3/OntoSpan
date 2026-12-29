@@ -1,0 +1,12 @@
+{
+  "id": "exp2_law_600_flipped_sign_s15",
+  "done_at": "2026-12-13 06:55:27",
+  "best_epoch": 12,
+  "tau_star": 0.5,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "17b47c3f67b6f28d80c1b314af7bff4732035530266c9db77d88b0e5b802b93c",
+  "job_fingerprint": "358b6842803468d74d2f51bbf494ae1cf64b5d408eb6d92be06070c5aa40b579",
+  "result_sha256": "5317904c8e6b2b0095a9780a551e9b035daafa71674f007ae7acbbee654e39ca"
+}

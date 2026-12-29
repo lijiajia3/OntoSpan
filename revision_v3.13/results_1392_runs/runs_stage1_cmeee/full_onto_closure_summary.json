@@ -1,0 +1,66 @@
+[
+  {
+    "domain": "medical",
+    "arm": "none",
+    "mode": "none",
+    "n": 3,
+    "test_f1_mean": 73.21,
+    "test_f1_sd": 0.27
+  },
+  {
+    "domain": "medical",
+    "arm": "none_lrtype1e3",
+    "mode": "none",
+    "n": 3,
+    "test_f1_mean": 73.34,
+    "test_f1_sd": 0.28
+  },
+  {
+    "domain": "medical",
+    "arm": "implicit",
+    "mode": "implicit",
+    "n": 3,
+    "test_f1_mean": 73.52,
+    "test_f1_sd": 0.27
+  },
+  {
+    "domain": "medical",
+    "arm": "explicit",
+    "mode": "explicit",
+    "n": 3,
+    "test_f1_mean": 73.62,
+    "test_f1_sd": 0.17
+  },
+  {
+    "domain": "law",
+    "arm": "none",
+    "mode": "none",
+    "n": 3,
+    "test_f1_mean": 90.39,
+    "test_f1_sd": 0.11
+  },
+  {
+    "domain": "law",
+    "arm": "none_lrtype1e3",
+    "mode": "none",
+    "n": 3,
+    "test_f1_mean": 90.32,
+    "test_f1_sd": 0.22
+  },
+  {
+    "domain": "law",
+    "arm": "implicit",
+    "mode": "implicit",
+    "n": 3,
+    "test_f1_mean": 90.11,
+    "test_f1_sd": 0.33
+  },
+  {
+    "domain": "law",
+    "arm": "explicit",
+    "mode": "explicit",
+    "n": 3,
+    "test_f1_mean": 89.96,
+    "test_f1_sd": 0.29
+  }
+]

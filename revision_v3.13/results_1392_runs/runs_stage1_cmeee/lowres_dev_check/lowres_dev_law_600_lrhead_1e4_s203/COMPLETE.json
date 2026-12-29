@@ -1,0 +1,12 @@
+{
+  "id": "lowres_dev_law_600_lrhead_1e4_s203",
+  "done_at": "2026-12-07 22:34:58",
+  "best_epoch": 25,
+  "tau_star": 0.8,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "907e439eb64406acd3d33d5026709f6afac57e3d30465b0488eb74151631e17e",
+  "job_fingerprint": "258eea3cda51f2b2d0e9cd43cb68c0889e4ee150cbeb4b022cd311db767fecce",
+  "result_sha256": "104a70bb8f865bb36fc0cb255b5ef2a5ec1a12c0c730e6ac589658ba9eba9929"
+}

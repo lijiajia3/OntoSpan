@@ -1,0 +1,12 @@
+{
+  "id": "full_closure_medical_implicit_s1",
+  "done_at": "2026-12-08 03:47:19",
+  "best_epoch": 5,
+  "tau_star": 0.5,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "30f0f271a6af4822452b79b52ad12de19a289c578f499c6bce940ca1a542148a",
+  "job_fingerprint": "bd25c9f2ee444cabd609e9edd46665ed812ceba72a1aa6c8e5f4ce75fa81926f",
+  "result_sha256": "351a7652fac31f25a21ad8e396deb6dc7116004e9f907006501878b817811ebb"
+}

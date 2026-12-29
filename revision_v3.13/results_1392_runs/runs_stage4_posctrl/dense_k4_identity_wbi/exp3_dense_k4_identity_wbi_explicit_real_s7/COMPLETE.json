@@ -1,0 +1,12 @@
+{
+  "id": "exp3_dense_k4_identity_wbi_explicit_real_s7",
+  "done_at": "2026-12-08 00:05:16",
+  "best_epoch": 24,
+  "tau_star": 0.5,
+  "encoder": "planted_antipodal_encoder",
+  "encoder_revision": null,
+  "is_stub": true,
+  "data_digest": "4d7be29a82f2318b73db1651b487fac5f363151db88ad54714aad558efd3c87e",
+  "job_fingerprint": "57475fcbb70231485e8a7aca8046c0d3d7a2a33bc75b777e1d22293ce841a8a0",
+  "result_sha256": "ca594630ca117853e3a0dfb88b46cd28179c019c7a917b9c192d2ee2946ddd19"
+}

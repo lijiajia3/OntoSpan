@@ -1,0 +1,44 @@
+[
+  {
+    "domain": "law",
+    "variant": "flat_lr2e5",
+    "n": 3,
+    "dev_f1_mean": 82.95,
+    "dev_f1_sd": 2.13
+  },
+  {
+    "domain": "law",
+    "variant": "lrhead_1e4",
+    "n": 3,
+    "dev_f1_mean": 84.55,
+    "dev_f1_sd": 0.62
+  },
+  {
+    "domain": "law",
+    "variant": "scaled_dot",
+    "n": 3,
+    "dev_f1_mean": 86.6,
+    "dev_f1_sd": 0.87
+  },
+  {
+    "domain": "medical",
+    "variant": "flat_lr2e5",
+    "n": 3,
+    "dev_f1_mean": 57.79,
+    "dev_f1_sd": 2.5
+  },
+  {
+    "domain": "medical",
+    "variant": "lrhead_1e4",
+    "n": 3,
+    "dev_f1_mean": 59.64,
+    "dev_f1_sd": 0.3
+  },
+  {
+    "domain": "medical",
+    "variant": "scaled_dot",
+    "n": 3,
+    "dev_f1_mean": 67.54,
+    "dev_f1_sd": 1.02
+  }
+]

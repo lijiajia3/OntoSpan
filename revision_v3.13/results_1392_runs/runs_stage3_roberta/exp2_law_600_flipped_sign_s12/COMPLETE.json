@@ -1,0 +1,12 @@
+{
+  "id": "exp2_law_600_flipped_sign_s12",
+  "done_at": "2026-12-18 05:17:30",
+  "best_epoch": 25,
+  "tau_star": 0.5,
+  "encoder": "hfl/chinese-roberta-wwm-ext",
+  "encoder_revision": "5c58d0b8ec1d9014354d691c538661bf00bfdb44",
+  "is_stub": false,
+  "data_digest": "00956e5380027d39005673f3f6be84f5895dc9f4395edd08fc7a115469583136",
+  "job_fingerprint": "0c603c16ff2b81328c6a5c494c96f2065fb0f1323e46b4ea6351599db70ef32b",
+  "result_sha256": "8108aa64b4a40d5af068badaf26b7b50b90530f4d3053d660d48842b546087b7"
+}

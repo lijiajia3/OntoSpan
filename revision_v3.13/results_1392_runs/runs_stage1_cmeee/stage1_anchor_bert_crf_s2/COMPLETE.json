@@ -1,0 +1,12 @@
+{
+  "id": "stage1_anchor_bert_crf_s2",
+  "done_at": "2026-12-07 20:35:51",
+  "best_epoch": 2,
+  "tau_star": 0.0,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "1008e7493f3954ae5df91a9997a23b82a9c755d588c58ea52f89f07c314bfff7",
+  "job_fingerprint": "ef31d465a3f828af4d3083138f321edf607e27aa049ce452a56682d4b28f1ae5",
+  "result_sha256": "60b094fe96bb462b8b1875592812c57100ede9d710ff6b81e9ba929e53013653"
+}

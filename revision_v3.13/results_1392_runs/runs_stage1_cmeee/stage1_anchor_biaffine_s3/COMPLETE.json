@@ -1,0 +1,12 @@
+{
+  "id": "stage1_anchor_biaffine_s3",
+  "done_at": "2026-12-07 19:30:45",
+  "best_epoch": 6,
+  "tau_star": 0.5,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "c8e29856ee835c373fbc59caa2838e8860d6a9e3217a92bd6fa86db9ce136dbf",
+  "job_fingerprint": "8bfef25c4b46af805837d455117dd6a4586ff2332ec53fb63ca41a6ba605ebf7",
+  "result_sha256": "aa0939797a00324189f4e999d766bc03ed4fff1c02b0a0c28808d4a1348ceb6b"
+}

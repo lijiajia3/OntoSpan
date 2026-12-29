@@ -1,0 +1,410 @@
+{
+  "medical": {
+    "full": {
+      "train": {
+        "sentences": 18400,
+        "total_mentions": 65630,
+        "type_me_total": 0,
+        "type_me_both_endpoints_present": 0,
+        "type_me_active_pairs": [],
+        "type_me_mentions": 0,
+        "type_me_mentions_pct": 0.0,
+        "inst_me_total": 8,
+        "inst_me_both_endpoints_exact": 4,
+        "inst_me_any_endpoint_exact": 8,
+        "inst_me_both_endpoints_substring": 4,
+        "inst_me_unique_concepts_exact": 11,
+        "inst_me_mentions_exact": 103,
+        "inst_me_mentions_exact_pct": 0.16,
+        "inst_me_mentions_substring": 110,
+        "parent_type_mentions": 4300,
+        "sentences_with_me_pair_cooccurrence": 1,
+        "attractive_type_edges_total": 2
+      },
+      "dev": {
+        "sentences": 2300,
+        "total_mentions": 8144,
+        "type_me_total": 0,
+        "type_me_both_endpoints_present": 0,
+        "type_me_active_pairs": [],
+        "type_me_mentions": 0,
+        "type_me_mentions_pct": 0.0,
+        "inst_me_total": 8,
+        "inst_me_both_endpoints_exact": 0,
+        "inst_me_any_endpoint_exact": 5,
+        "inst_me_both_endpoints_substring": 0,
+        "inst_me_unique_concepts_exact": 5,
+        "inst_me_mentions_exact": 12,
+        "inst_me_mentions_exact_pct": 0.15,
+        "inst_me_mentions_substring": 14,
+        "parent_type_mentions": 539,
+        "sentences_with_me_pair_cooccurrence": 0,
+        "attractive_type_edges_total": 2
+      },
+      "test": {
+        "sentences": 2300,
+        "total_mentions": 8322,
+        "type_me_total": 0,
+        "type_me_both_endpoints_present": 0,
+        "type_me_active_pairs": [],
+        "type_me_mentions": 0,
+        "type_me_mentions_pct": 0.0,
+        "inst_me_total": 8,
+        "inst_me_both_endpoints_exact": 1,
+        "inst_me_any_endpoint_exact": 5,
+        "inst_me_both_endpoints_substring": 1,
+        "inst_me_unique_concepts_exact": 5,
+        "inst_me_mentions_exact": 13,
+        "inst_me_mentions_exact_pct": 0.16,
+        "inst_me_mentions_substring": 13,
+        "parent_type_mentions": 531,
+        "sentences_with_me_pair_cooccurrence": 0,
+        "attractive_type_edges_total": 2
+      }
+    },
+    "capped": {
+      "train": {
+        "sentences": 600,
+        "total_mentions": 2192,
+        "type_me_total": 0,
+        "type_me_both_endpoints_present": 0,
+        "type_me_active_pairs": [],
+        "type_me_mentions": 0,
+        "type_me_mentions_pct": 0.0,
+        "inst_me_total": 8,
+        "inst_me_both_endpoints_exact": 0,
+        "inst_me_any_endpoint_exact": 4,
+        "inst_me_both_endpoints_substring": 0,
+        "inst_me_unique_concepts_exact": 4,
+        "inst_me_mentions_exact": 5,
+        "inst_me_mentions_exact_pct": 0.23,
+        "inst_me_mentions_substring": 5,
+        "parent_type_mentions": 142,
+        "sentences_with_me_pair_cooccurrence": 0,
+        "attractive_type_edges_total": 2
+      },
+      "dev": {
+        "sentences": 100,
+        "total_mentions": 282,
+        "type_me_total": 0,
+        "type_me_both_endpoints_present": 0,
+        "type_me_active_pairs": [],
+        "type_me_mentions": 0,
+        "type_me_mentions_pct": 0.0,
+        "inst_me_total": 8,
+        "inst_me_both_endpoints_exact": 0,
+        "inst_me_any_endpoint_exact": 0,
+        "inst_me_both_endpoints_substring": 0,
+        "inst_me_unique_concepts_exact": 0,
+        "inst_me_mentions_exact": 0,
+        "inst_me_mentions_exact_pct": 0.0,
+        "inst_me_mentions_substring": 0,
+        "parent_type_mentions": 22,
+        "sentences_with_me_pair_cooccurrence": 0,
+        "attractive_type_edges_total": 2
+      },
+      "test": {
+        "sentences": 300,
+        "total_mentions": 1106,
+        "type_me_total": 0,
+        "type_me_both_endpoints_present": 0,
+        "type_me_active_pairs": [],
+        "type_me_mentions": 0,
+        "type_me_mentions_pct": 0.0,
+        "inst_me_total": 8,
+        "inst_me_both_endpoints_exact": 0,
+        "inst_me_any_endpoint_exact": 1,
+        "inst_me_both_endpoints_substring": 0,
+        "inst_me_unique_concepts_exact": 1,
+        "inst_me_mentions_exact": 2,
+        "inst_me_mentions_exact_pct": 0.18,
+        "inst_me_mentions_substring": 2,
+        "parent_type_mentions": 67,
+        "sentences_with_me_pair_cooccurrence": 0,
+        "attractive_type_edges_total": 2
+      }
+    }
+  },
+  "tcm": {
+    "full": {
+      "train": {
+        "sentences": 5580,
+        "total_mentions": 37236,
+        "type_me_total": 0,
+        "type_me_both_endpoints_present": 0,
+        "type_me_active_pairs": [],
+        "type_me_mentions": 0,
+        "type_me_mentions_pct": 0.0,
+        "inst_me_total": 63,
+        "inst_me_both_endpoints_exact": 17,
+        "inst_me_any_endpoint_exact": 52,
+        "inst_me_both_endpoints_substring": 17,
+        "inst_me_unique_concepts_exact": 31,
+        "inst_me_mentions_exact": 1621,
+        "inst_me_mentions_exact_pct": 4.35,
+        "inst_me_mentions_substring": 1691,
+        "parent_type_mentions": 10268,
+        "sentences_with_me_pair_cooccurrence": 15,
+        "attractive_type_edges_total": 2
+      },
+      "dev": {
+        "sentences": 619,
+        "total_mentions": 4026,
+        "type_me_total": 0,
+        "type_me_both_endpoints_present": 0,
+        "type_me_active_pairs": [],
+        "type_me_mentions": 0,
+        "type_me_mentions_pct": 0.0,
+        "inst_me_total": 63,
+        "inst_me_both_endpoints_exact": 6,
+        "inst_me_any_endpoint_exact": 44,
+        "inst_me_both_endpoints_substring": 6,
+        "inst_me_unique_concepts_exact": 23,
+        "inst_me_mentions_exact": 156,
+        "inst_me_mentions_exact_pct": 3.87,
+        "inst_me_mentions_substring": 162,
+        "parent_type_mentions": 1002,
+        "sentences_with_me_pair_cooccurrence": 1,
+        "attractive_type_edges_total": 2
+      },
+      "test": {
+        "sentences": 1517,
+        "total_mentions": 9298,
+        "type_me_total": 0,
+        "type_me_both_endpoints_present": 0,
+        "type_me_active_pairs": [],
+        "type_me_mentions": 0,
+        "type_me_mentions_pct": 0.0,
+        "inst_me_total": 63,
+        "inst_me_both_endpoints_exact": 10,
+        "inst_me_any_endpoint_exact": 47,
+        "inst_me_both_endpoints_substring": 10,
+        "inst_me_unique_concepts_exact": 27,
+        "inst_me_mentions_exact": 359,
+        "inst_me_mentions_exact_pct": 3.86,
+        "inst_me_mentions_substring": 372,
+        "parent_type_mentions": 2347,
+        "sentences_with_me_pair_cooccurrence": 3,
+        "attractive_type_edges_total": 2
+      }
+    },
+    "capped": {
+      "train": {
+        "sentences": 600,
+        "total_mentions": 4175,
+        "type_me_total": 0,
+        "type_me_both_endpoints_present": 0,
+        "type_me_active_pairs": [],
+        "type_me_mentions": 0,
+        "type_me_mentions_pct": 0.0,
+        "inst_me_total": 63,
+        "inst_me_both_endpoints_exact": 11,
+        "inst_me_any_endpoint_exact": 47,
+        "inst_me_both_endpoints_substring": 11,
+        "inst_me_unique_concepts_exact": 24,
+        "inst_me_mentions_exact": 180,
+        "inst_me_mentions_exact_pct": 4.31,
+        "inst_me_mentions_substring": 185,
+        "parent_type_mentions": 1130,
+        "sentences_with_me_pair_cooccurrence": 2,
+        "attractive_type_edges_total": 2
+      },
+      "dev": {
+        "sentences": 100,
+        "total_mentions": 670,
+        "type_me_total": 0,
+        "type_me_both_endpoints_present": 0,
+        "type_me_active_pairs": [],
+        "type_me_mentions": 0,
+        "type_me_mentions_pct": 0.0,
+        "inst_me_total": 63,
+        "inst_me_both_endpoints_exact": 1,
+        "inst_me_any_endpoint_exact": 24,
+        "inst_me_both_endpoints_substring": 2,
+        "inst_me_unique_concepts_exact": 10,
+        "inst_me_mentions_exact": 16,
+        "inst_me_mentions_exact_pct": 2.39,
+        "inst_me_mentions_substring": 18,
+        "parent_type_mentions": 148,
+        "sentences_with_me_pair_cooccurrence": 1,
+        "attractive_type_edges_total": 2
+      },
+      "test": {
+        "sentences": 300,
+        "total_mentions": 1880,
+        "type_me_total": 0,
+        "type_me_both_endpoints_present": 0,
+        "type_me_active_pairs": [],
+        "type_me_mentions": 0,
+        "type_me_mentions_pct": 0.0,
+        "inst_me_total": 63,
+        "inst_me_both_endpoints_exact": 4,
+        "inst_me_any_endpoint_exact": 38,
+        "inst_me_both_endpoints_substring": 4,
+        "inst_me_unique_concepts_exact": 18,
+        "inst_me_mentions_exact": 87,
+        "inst_me_mentions_exact_pct": 4.63,
+        "inst_me_mentions_substring": 92,
+        "parent_type_mentions": 507,
+        "sentences_with_me_pair_cooccurrence": 2,
+        "attractive_type_edges_total": 2
+      }
+    }
+  },
+  "law": {
+    "full": {
+      "train": {
+        "sentences": 4198,
+        "total_mentions": 21149,
+        "type_me_total": 3,
+        "type_me_both_endpoints_present": 1,
+        "type_me_active_pairs": [
+          [
+            "犯罪嫌疑人",
+            "受害人"
+          ]
+        ],
+        "type_me_mentions": 7467,
+        "type_me_mentions_pct": 35.31,
+        "inst_me_total": 0,
+        "inst_me_both_endpoints_exact": 0,
+        "inst_me_any_endpoint_exact": 0,
+        "inst_me_both_endpoints_substring": 0,
+        "inst_me_unique_concepts_exact": 0,
+        "inst_me_mentions_exact": 0,
+        "inst_me_mentions_exact_pct": 0.0,
+        "inst_me_mentions_substring": 0,
+        "parent_type_mentions": 0,
+        "sentences_with_me_pair_cooccurrence": 1581,
+        "attractive_type_edges_total": 2
+      },
+      "dev": {
+        "sentences": 525,
+        "total_mentions": 2821,
+        "type_me_total": 3,
+        "type_me_both_endpoints_present": 1,
+        "type_me_active_pairs": [
+          [
+            "犯罪嫌疑人",
+            "受害人"
+          ]
+        ],
+        "type_me_mentions": 1081,
+        "type_me_mentions_pct": 38.32,
+        "inst_me_total": 0,
+        "inst_me_both_endpoints_exact": 0,
+        "inst_me_any_endpoint_exact": 0,
+        "inst_me_both_endpoints_substring": 0,
+        "inst_me_unique_concepts_exact": 0,
+        "inst_me_mentions_exact": 0,
+        "inst_me_mentions_exact_pct": 0.0,
+        "inst_me_mentions_substring": 0,
+        "parent_type_mentions": 0,
+        "sentences_with_me_pair_cooccurrence": 221,
+        "attractive_type_edges_total": 2
+      },
+      "test": {
+        "sentences": 524,
+        "total_mentions": 2691,
+        "type_me_total": 3,
+        "type_me_both_endpoints_present": 1,
+        "type_me_active_pairs": [
+          [
+            "犯罪嫌疑人",
+            "受害人"
+          ]
+        ],
+        "type_me_mentions": 1023,
+        "type_me_mentions_pct": 38.02,
+        "inst_me_total": 0,
+        "inst_me_both_endpoints_exact": 0,
+        "inst_me_any_endpoint_exact": 0,
+        "inst_me_both_endpoints_substring": 0,
+        "inst_me_unique_concepts_exact": 0,
+        "inst_me_mentions_exact": 0,
+        "inst_me_mentions_exact_pct": 0.0,
+        "inst_me_mentions_substring": 0,
+        "parent_type_mentions": 0,
+        "sentences_with_me_pair_cooccurrence": 206,
+        "attractive_type_edges_total": 2
+      }
+    },
+    "capped": {
+      "train": {
+        "sentences": 600,
+        "total_mentions": 2993,
+        "type_me_total": 3,
+        "type_me_both_endpoints_present": 1,
+        "type_me_active_pairs": [
+          [
+            "犯罪嫌疑人",
+            "受害人"
+          ]
+        ],
+        "type_me_mentions": 1073,
+        "type_me_mentions_pct": 35.85,
+        "inst_me_total": 0,
+        "inst_me_both_endpoints_exact": 0,
+        "inst_me_any_endpoint_exact": 0,
+        "inst_me_both_endpoints_substring": 0,
+        "inst_me_unique_concepts_exact": 0,
+        "inst_me_mentions_exact": 0,
+        "inst_me_mentions_exact_pct": 0.0,
+        "inst_me_mentions_substring": 0,
+        "parent_type_mentions": 0,
+        "sentences_with_me_pair_cooccurrence": 226,
+        "attractive_type_edges_total": 2
+      },
+      "dev": {
+        "sentences": 100,
+        "total_mentions": 599,
+        "type_me_total": 3,
+        "type_me_both_endpoints_present": 1,
+        "type_me_active_pairs": [
+          [
+            "犯罪嫌疑人",
+            "受害人"
+          ]
+        ],
+        "type_me_mentions": 240,
+        "type_me_mentions_pct": 40.07,
+        "inst_me_total": 0,
+        "inst_me_both_endpoints_exact": 0,
+        "inst_me_any_endpoint_exact": 0,
+        "inst_me_both_endpoints_substring": 0,
+        "inst_me_unique_concepts_exact": 0,
+        "inst_me_mentions_exact": 0,
+        "inst_me_mentions_exact_pct": 0.0,
+        "inst_me_mentions_substring": 0,
+        "parent_type_mentions": 0,
+        "sentences_with_me_pair_cooccurrence": 47,
+        "attractive_type_edges_total": 2
+      },
+      "test": {
+        "sentences": 300,
+        "total_mentions": 1482,
+        "type_me_total": 3,
+        "type_me_both_endpoints_present": 1,
+        "type_me_active_pairs": [
+          [
+            "犯罪嫌疑人",
+            "受害人"
+          ]
+        ],
+        "type_me_mentions": 574,
+        "type_me_mentions_pct": 38.73,
+        "inst_me_total": 0,
+        "inst_me_both_endpoints_exact": 0,
+        "inst_me_any_endpoint_exact": 0,
+        "inst_me_both_endpoints_substring": 0,
+        "inst_me_unique_concepts_exact": 0,
+        "inst_me_mentions_exact": 0,
+        "inst_me_mentions_exact_pct": 0.0,
+        "inst_me_mentions_substring": 0,
+        "parent_type_mentions": 0,
+        "sentences_with_me_pair_cooccurrence": 111,
+        "attractive_type_edges_total": 2
+      }
+    }
+  }
+}

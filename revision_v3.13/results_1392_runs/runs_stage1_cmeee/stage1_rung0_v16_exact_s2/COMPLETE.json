@@ -1,0 +1,12 @@
+{
+  "id": "stage1_rung0_v16_exact_s2",
+  "done_at": "2026-12-06 20:28:19",
+  "best_epoch": 5,
+  "tau_star": 0.95,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "1008e7493f3954ae5df91a9997a23b82a9c755d588c58ea52f89f07c314bfff7",
+  "job_fingerprint": "15d6b537e5cc952e91fe743926b4c63f69b11b6af240e6ad4c1b2f05416c3018",
+  "result_sha256": "021c852070f6aef1d13b890794fe9da2f9400be3fbb8d4065fbd40524022d669"
+}

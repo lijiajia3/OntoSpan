@@ -1,0 +1,12 @@
+{
+  "id": "exp2_medical_600_none_lrtype1e3_s9",
+  "done_at": "2026-12-15 09:00:18",
+  "best_epoch": 21,
+  "tau_star": 0.6,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "c688445bc3745fb14d7ed7ca748d481ab762a1641fea8daf0bfb70fc27c86b3a",
+  "job_fingerprint": "e7715f1fb757f5bac44c9c18e6572533537deacc1b3bbba72ca6a566f2f58bf1",
+  "result_sha256": "4349b25dbc750bbb4ba8c05b589f65525732669856dc8563361e346b54ee1511"
+}

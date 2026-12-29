@@ -1,0 +1,12 @@
+{
+  "id": "stage1_rung5b_scaled_dot_s3",
+  "done_at": "2026-12-07 05:41:32",
+  "best_epoch": 3,
+  "tau_star": 0.45,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "c8e29856ee835c373fbc59caa2838e8860d6a9e3217a92bd6fa86db9ce136dbf",
+  "job_fingerprint": "5a54d8c96e87c8ad726eaecc82990fd1c60300826caa6527497b3c0847cebe00",
+  "result_sha256": "006e0ff51d0c2965fbc6f7bf5a7d8456c2b055c8ace529d45d2c1e4af92dd3a9"
+}

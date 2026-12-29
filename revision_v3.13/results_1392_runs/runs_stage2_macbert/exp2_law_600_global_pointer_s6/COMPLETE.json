@@ -1,0 +1,12 @@
+{
+  "id": "exp2_law_600_global_pointer_s6",
+  "done_at": "2026-12-10 05:17:57",
+  "best_epoch": 25,
+  "tau_star": 0.5,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "792d46feafbdea361a4a64a7b9ce552baada988bbbf0c3cd1db98bcb70b76c13",
+  "job_fingerprint": "6876ffef54eebab739776ffb1320d3db5fd2036c79a9e5bcafdd25a2f73d11fe",
+  "result_sha256": "84a8e0b29f56d7cb430dbedc181e95a6f6db2e9b81fbc230a90d458ce1b28afd"
+}

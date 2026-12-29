@@ -1,0 +1,12 @@
+{
+  "id": "full_closure_law_explicit_s2",
+  "done_at": "2026-12-09 22:54:05",
+  "best_epoch": 7,
+  "tau_star": 0.55,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "bafe28af73b8ade3cb85358e98a9e57a65ba88cac82e8b636c3ea039898a7468",
+  "job_fingerprint": "a6e199a5556b7ec5883caeaa4e63c37c254bac7ce398a08e3a6e665aeee2d023",
+  "result_sha256": "8b321ae3e8de1b495a8188106e50077790d32ce01c41e9a9d00594362eb59c7c"
+}

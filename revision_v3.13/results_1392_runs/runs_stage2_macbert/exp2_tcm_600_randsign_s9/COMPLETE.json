@@ -1,0 +1,12 @@
+{
+  "id": "exp2_tcm_600_randsign_s9",
+  "done_at": "2026-12-16 08:49:25",
+  "best_epoch": 17,
+  "tau_star": 0.45,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "0916495b5f9cd0754924400d04865c976fcf3e5295fc58fb05d53234540249c6",
+  "job_fingerprint": "23ed70b6725f3a4e5228e425a4d8e07ce34b11c1b9bc1226fd9160e81543e73e",
+  "result_sha256": "ff37901c46c692a96655f1b8db03faf2bddd71bd68cf81ee742038cd7b3235ef"
+}

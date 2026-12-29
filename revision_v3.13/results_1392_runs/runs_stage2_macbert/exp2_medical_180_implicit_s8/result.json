@@ -1,0 +1,707 @@
+{
+  "job": {
+    "id": "exp2_medical_180_implicit_s8",
+    "family": "stage2_calibrated_macbert",
+    "domain": "medical",
+    "frac": 0.3,
+    "mode": "implicit",
+    "perturb": "real",
+    "seed": 8,
+    "encoder": "hfl/chinese-macbert-base",
+    "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+    "w_null": 1.0,
+    "rho": 0,
+    "lmax": 25,
+    "max_length": 256,
+    "lr": 2e-05,
+    "lr_head": null,
+    "lr_type": 0.001,
+    "scale_logits": true,
+    "identity_wbi": false,
+    "max_epochs": 25,
+    "patience": 8,
+    "warmup_ratio": 0.0,
+    "grad_clip": 0.0,
+    "gnn_depth": 2,
+    "lam": 0.1,
+    "gamma": 1.0,
+    "me_weight": 1.0,
+    "batch_size": 8,
+    "accum": 1,
+    "fast_spans": true,
+    "type_mutex": false,
+    "score_anchors": false,
+    "fixed_tau": 0.0,
+    "tune_tau_during_es": false
+  },
+  "splits": {
+    "domain": "medical",
+    "train_source": 15000,
+    "train_count": 180,
+    "capped_count": 600,
+    "dev_count": 100,
+    "test_count": 2500,
+    "test_source": 2500,
+    "train_cap": 600,
+    "dev_cap": 100,
+    "test_cap": 0,
+    "frac": 0.3,
+    "seed": 8,
+    "has_capped300_slice": true
+  },
+  "perturbation_audit": {
+    "requested": "real",
+    "mode": "implicit",
+    "orig_tmutex": 0,
+    "orig_imutex": 8,
+    "active_tmutex": 0,
+    "active_imutex": 8,
+    "active_pos_edges": 16,
+    "active_neg_edges": 8,
+    "flipped_edges": 0,
+    "removed_neg_edges": 0,
+    "anchor_count": 14,
+    "score_anchors": false
+  },
+  "types": [
+    "∅",
+    "临床表现",
+    "医疗程序",
+    "医疗设备",
+    "微生物",
+    "检验项目",
+    "疾病",
+    "科室",
+    "药物",
+    "身体部位"
+  ],
+  "best_epoch": 1,
+  "epochs_run": 9,
+  "stopped_early": true,
+  "fixed_tau": 0.0,
+  "tau_star": 0.05,
+  "dev_raw": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 507
+  },
+  "dev_calibrated": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 507
+  },
+  "dev_tau_curve": [
+    {
+      "tau": 0.05,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.1,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.15,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.2,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.25,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.3,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.35,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.4,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.45,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.5,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.55,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.6,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.65,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.7,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.75,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.8,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.85,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.9,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    },
+    {
+      "tau": 0.95,
+      "F1": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "reach_F1": 0.0
+    }
+  ],
+  "dev_coverage": {
+    "gold": 507,
+    "candidate_reachable": 505,
+    "unreachable": 2,
+    "reachable_pct": 99.61
+  },
+  "test_raw": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 13100
+  },
+  "test_reach_raw": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 12982
+  },
+  "test_per_type_raw": {
+    "临床表现": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2638
+    },
+    "医疗程序": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1749
+    },
+    "医疗设备": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 92
+    },
+    "微生物": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 303
+    },
+    "检验项目": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 674
+    },
+    "疾病": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3230
+    },
+    "科室": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 54
+    },
+    "药物": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 710
+    },
+    "身体部位": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3650
+    }
+  },
+  "test_error_breakdown_raw": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 13100,
+    "boundary_right_type_wrong": 0,
+    "type_error_share_of_fp": 0.0
+  },
+  "test_anchor_mentions_raw": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 14,
+    "gold_anchors": 14
+  },
+  "test_dedup_raw": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 13100
+  },
+  "n_train_test_overlap": 0,
+  "n_train_dev_test_overlap": 0,
+  "test_capped300_raw": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1469
+  },
+  "test_capped300_reach": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1453
+  },
+  "test_calibrated": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 13100
+  },
+  "test_reach_calibrated": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 12982
+  },
+  "test_per_type_calibrated": {
+    "临床表现": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2638
+    },
+    "医疗程序": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1749
+    },
+    "医疗设备": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 92
+    },
+    "微生物": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 303
+    },
+    "检验项目": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 674
+    },
+    "疾病": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3230
+    },
+    "科室": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 54
+    },
+    "药物": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 710
+    },
+    "身体部位": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3650
+    }
+  },
+  "test_coverage": {
+    "gold": 13100,
+    "candidate_reachable": 12982,
+    "unreachable": 118,
+    "reachable_pct": 99.1
+  },
+  "geometry": {
+    "initial": {
+      "type_pairs": [],
+      "ontology_regularizer": 31.81298
+    },
+    "best": {
+      "type_pairs": [],
+      "ontology_regularizer": 31.20885
+    },
+    "test_span_centroids": null
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 3.38411,
+      "dev_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 507
+      },
+      "dev_reach_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 505
+      },
+      "dev_monitored_f1": 0.0,
+      "dev_ep_tau": 0.0,
+      "train_secs": 2.84,
+      "eval_secs": 0.49
+    },
+    {
+      "epoch": 2,
+      "loss": 3.14157,
+      "dev_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 507
+      },
+      "dev_reach_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 505
+      },
+      "dev_monitored_f1": 0.0,
+      "dev_ep_tau": 0.0,
+      "train_secs": 2.84,
+      "eval_secs": 0.41
+    },
+    {
+      "epoch": 3,
+      "loss": 3.0656,
+      "dev_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 507
+      },
+      "dev_reach_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 505
+      },
+      "dev_monitored_f1": 0.0,
+      "dev_ep_tau": 0.0,
+      "train_secs": 2.83,
+      "eval_secs": 0.41
+    },
+    {
+      "epoch": 4,
+      "loss": 2.99143,
+      "dev_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 507
+      },
+      "dev_reach_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 505
+      },
+      "dev_monitored_f1": 0.0,
+      "dev_ep_tau": 0.0,
+      "train_secs": 2.8,
+      "eval_secs": 0.41
+    },
+    {
+      "epoch": 5,
+      "loss": 2.9086,
+      "dev_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 507
+      },
+      "dev_reach_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 505
+      },
+      "dev_monitored_f1": 0.0,
+      "dev_ep_tau": 0.0,
+      "train_secs": 2.88,
+      "eval_secs": 0.41
+    },
+    {
+      "epoch": 6,
+      "loss": 2.82375,
+      "dev_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 507
+      },
+      "dev_reach_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 505
+      },
+      "dev_monitored_f1": 0.0,
+      "dev_ep_tau": 0.0,
+      "train_secs": 2.84,
+      "eval_secs": 0.41
+    },
+    {
+      "epoch": 7,
+      "loss": 2.7363,
+      "dev_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 507
+      },
+      "dev_reach_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 505
+      },
+      "dev_monitored_f1": 0.0,
+      "dev_ep_tau": 0.0,
+      "train_secs": 2.83,
+      "eval_secs": 0.41
+    },
+    {
+      "epoch": 8,
+      "loss": 2.64485,
+      "dev_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 507
+      },
+      "dev_reach_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 505
+      },
+      "dev_monitored_f1": 0.0,
+      "dev_ep_tau": 0.0,
+      "train_secs": 2.84,
+      "eval_secs": 0.41
+    },
+    {
+      "epoch": 9,
+      "loss": 2.55003,
+      "dev_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 507
+      },
+      "dev_reach_fixed": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 505
+      },
+      "dev_monitored_f1": 0.0,
+      "dev_ep_tau": 0.0,
+      "train_secs": 2.81,
+      "eval_secs": 0.42
+    }
+  ],
+  "runtime": {
+    "total_seconds": 40.25,
+    "python": "3.11.18",
+    "torch": "2.15.0+cu132",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "resolved_snapshot": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+    "job_fingerprint": "df39fe9eb2b5f62e9f03f8785443ba257a514eb7b02746352547c3b55bed35ec",
+    "data_digest": "67f4f2bbf29a48d3043e6d0a38497619dbd8e4095e14adc823cbb8d42b3464c2",
+    "is_stub": false
+  }
+}

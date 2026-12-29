@@ -1,0 +1,12 @@
+{
+  "id": "exp2_law_600_explicit_s10",
+  "done_at": "2026-12-13 02:17:02",
+  "best_epoch": 22,
+  "tau_star": 0.55,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "84ef55c2b08a24bd5f4a3e5097f9fabf26e40677085fb1db4bf36b7d39100fe5",
+  "job_fingerprint": "841aaa53c23f24f7ede44ccdad078579948b767010c7d09a02f8e3ed3894fc06",
+  "result_sha256": "644a2ca5bb2352efd293aa3e82d5f78bf2b55752ef2ec7f3ad98d371074b6b62"
+}

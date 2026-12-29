@@ -1,0 +1,12 @@
+{
+  "id": "exp2_medical_600_implicit_removed_s7",
+  "done_at": "2026-12-19 00:19:10",
+  "best_epoch": 22,
+  "tau_star": 0.5,
+  "encoder": "hfl/chinese-roberta-wwm-ext",
+  "encoder_revision": "5c58d0b8ec1d9014354d691c538661bf00bfdb44",
+  "is_stub": false,
+  "data_digest": "31a290f89dd7e5e029be940440d95012738f40cce83a4824e3c276d6ee93e3b1",
+  "job_fingerprint": "a59c870215cb42187a177df448cb0d8c107278a4794fabd343a437fa9579a7c6",
+  "result_sha256": "6c0af20c60a87070406cfa419f71d13e039549209471edc3791dd3fab8100e8c"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "exp2_medical_180_implicit_s6",
+  "done_at": "2026-12-14 20:11:37",
+  "best_epoch": 23,
+  "tau_star": 0.45,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "1a7091fb437b20e7ed3540996c35d3b3412afd5441ca5b1b997e20aa15134567",
+  "job_fingerprint": "0a4afe4d5ae6211c1f98140433866ee5fcbcee7a666ad72ea76ebcd6e6a939fd",
+  "result_sha256": "d3ea33440eed7585236753a20e6ae1f63d6b07ec8eccc8dc36aa1c31d35c3631"
+}

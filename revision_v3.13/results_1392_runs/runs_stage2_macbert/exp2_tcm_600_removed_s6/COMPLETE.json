@@ -1,0 +1,12 @@
+{
+  "id": "exp2_tcm_600_removed_s6",
+  "done_at": "2026-12-16 06:21:59",
+  "best_epoch": 20,
+  "tau_star": 0.5,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "8d340e0b314c2a2153e86bd3fa8b75c29cb34e96bdc0855a474568037a9bdeda",
+  "job_fingerprint": "9143fe60fc4f3212900981de4c26ece485c40b1271bdac3bd36655a266a8a6a9",
+  "result_sha256": "6bc3803aa2f4ede1d729c7da7729294080b3df3d835c0ecc64fa6fd38d3d0f09"
+}

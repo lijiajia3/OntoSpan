@@ -1,0 +1,12 @@
+{
+  "id": "exp2_law_180_implicit_flipped_s8",
+  "done_at": "2026-12-14 06:38:11",
+  "best_epoch": 25,
+  "tau_star": 0.45,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "03d775c4c35ecba5792ac5b6af7d504b26cf109407df8460b634c6b36c2ccba1",
+  "job_fingerprint": "420353dc43a32cba7700df40176eeecfe86e1d56c805f5f048af145a59d4b4f0",
+  "result_sha256": "5e1d10d0cb13efa40ca825f7dfa3da5658f9654ff094fe9757fc748032c47d1f"
+}

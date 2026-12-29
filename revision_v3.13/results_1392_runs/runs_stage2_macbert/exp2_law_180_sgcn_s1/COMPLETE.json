@@ -1,0 +1,12 @@
+{
+  "id": "exp2_law_180_sgcn_s1",
+  "done_at": "2026-12-14 04:56:59",
+  "best_epoch": 25,
+  "tau_star": 0.4,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "e12a955ffff522caf8e66568c652e89f19cea2697fa2daa19fbf55f3044e2979",
+  "job_fingerprint": "aca607e8733780ccb73153125c6fd17fcbf0a259308411a0e242f6bd5babae3b",
+  "result_sha256": "926af2922358925c76d2b0d79aa3fec137365c4866d509d6abbcfc64bd76974b"
+}

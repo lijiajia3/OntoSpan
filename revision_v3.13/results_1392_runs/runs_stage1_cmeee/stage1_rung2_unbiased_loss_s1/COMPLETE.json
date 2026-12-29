@@ -1,0 +1,12 @@
+{
+  "id": "stage1_rung2_unbiased_loss_s1",
+  "done_at": "2026-12-06 21:07:18",
+  "best_epoch": 5,
+  "tau_star": 0.55,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "30f0f271a6af4822452b79b52ad12de19a289c578f499c6bce940ca1a542148a",
+  "job_fingerprint": "866c16f7797e9750da5e8c0b9ec0b245d51291257986ead0a4edf5a69856b19f",
+  "result_sha256": "1127ab8c3a7821560dceec5f7062185546799462265eb318ca9272796b1ae239"
+}

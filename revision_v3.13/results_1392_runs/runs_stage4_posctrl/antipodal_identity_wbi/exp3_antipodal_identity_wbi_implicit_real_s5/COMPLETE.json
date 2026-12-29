@@ -1,0 +1,12 @@
+{
+  "id": "exp3_antipodal_identity_wbi_implicit_real_s5",
+  "done_at": "2026-12-08 00:02:14",
+  "best_epoch": 30,
+  "tau_star": 0.3,
+  "encoder": "planted_antipodal_encoder",
+  "encoder_revision": null,
+  "is_stub": true,
+  "data_digest": "f331d1c8ce0731240e644ee9a8558b63b1b58cf563606633c2197e992215cfc5",
+  "job_fingerprint": "d2a943861c7e1190e7556b286e9ffc4192dd05cab74e4ab11deacaf50f675440",
+  "result_sha256": "8d25e17763a8e0614fdb7e7ba886e3d2129a71e3b0b1bad36772b4517aaae6f5"
+}

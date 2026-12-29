@@ -1,0 +1,12 @@
+{
+  "id": "stage1_rung3_converged_s1",
+  "done_at": "2026-12-06 22:26:57",
+  "best_epoch": 6,
+  "tau_star": 0.5,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "30f0f271a6af4822452b79b52ad12de19a289c578f499c6bce940ca1a542148a",
+  "job_fingerprint": "d5994dc3109929ad80eeb97c68f11b719b7b671e045950159a8a1f23b3f2263b",
+  "result_sha256": "89b550369ed5624e7faf31c6902180409a6f6a4a7b6c4a172cf4659673fa703e"
+}

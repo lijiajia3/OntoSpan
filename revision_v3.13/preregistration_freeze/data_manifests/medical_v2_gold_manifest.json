@@ -1,0 +1,30 @@
+{
+  "source": "CMeEE-V2.zip",
+  "seed": 20261204,
+  "splits": {
+    "train": {
+      "count": 15000,
+      "empty_entities": 68,
+      "total_entities": 82649,
+      "reach_lmax15_pct": 96.75,
+      "reach_lmax25_pct": 99.29,
+      "sha256": "8040cc4d6dca55607ad7965fef819228183debbb14dcbbba7b7810b71c4693de"
+    },
+    "dev": {
+      "count": 2500,
+      "empty_entities": 7,
+      "total_entities": 12981,
+      "reach_lmax15_pct": 96.08,
+      "reach_lmax25_pct": 99.1,
+      "sha256": "4ccdbbaf2ea33ff763b250d2f4dd1cdca322659b725f4611cb95ba4cd7ef7262"
+    },
+    "test": {
+      "count": 2500,
+      "empty_entities": 11,
+      "total_entities": 13100,
+      "reach_lmax15_pct": 96.32,
+      "reach_lmax25_pct": 99.21,
+      "sha256": "ea1349129dc09f2059c4ce2194c389c75a39543a28ca3927d0472c4aea0c78a1"
+    }
+  }
+}

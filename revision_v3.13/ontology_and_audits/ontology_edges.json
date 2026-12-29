@@ -1,0 +1,522 @@
+{
+  "license": "CC-BY-4.0",
+  "source_module": "revision_v3.13/preregistration_freeze/v16_core/build_datasets.py",
+  "domains": {
+    "law": {
+      "type_layer_attractive": [
+        {
+          "source": "原告",
+          "target": "第三人",
+          "relation": "related-to",
+          "sign": 1
+        },
+        {
+          "source": "罪名",
+          "target": "法条",
+          "relation": "related-to",
+          "sign": 1
+        }
+      ],
+      "type_layer_mutex": [
+        {
+          "source": "原告",
+          "target": "被告",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "上诉人",
+          "target": "被上诉人",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "犯罪嫌疑人",
+          "target": "受害人",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        }
+      ],
+      "instance_layer_mutex": [],
+      "counts": {
+        "type_layer_attractive": 2,
+        "type_layer_mutex": 3,
+        "instance_layer_mutex": 0
+      }
+    },
+    "medical": {
+      "type_layer_attractive": [
+        {
+          "source": "临床表现",
+          "target": "疾病",
+          "relation": "related-to",
+          "sign": 1
+        },
+        {
+          "source": "药物",
+          "target": "疾病",
+          "relation": "related-to",
+          "sign": 1
+        }
+      ],
+      "type_layer_mutex": [],
+      "instance_layer_mutex": [
+        {
+          "source": "华法林",
+          "target": "阿司匹林",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "华法林",
+          "target": "阿托伐他汀",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "辛伐他汀",
+          "target": "克拉霉素",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "辛伐他汀",
+          "target": "红霉素",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "螺内酯",
+          "target": "氯化钾",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "地高辛",
+          "target": "胺碘酮",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "甲氨蝶呤",
+          "target": "复方新诺明",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "氟西汀",
+          "target": "司来吉兰",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        }
+      ],
+      "counts": {
+        "type_layer_attractive": 2,
+        "type_layer_mutex": 0,
+        "instance_layer_mutex": 8
+      }
+    },
+    "tcm": {
+      "type_layer_attractive": [
+        {
+          "source": "症状",
+          "target": "证候",
+          "relation": "related-to",
+          "sign": 1
+        },
+        {
+          "source": "中药",
+          "target": "方剂",
+          "relation": "related-to",
+          "sign": 1
+        }
+      ],
+      "type_layer_mutex": [],
+      "instance_layer_mutex": [
+        {
+          "source": "甘草",
+          "target": "甘遂",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "甘草",
+          "target": "大戟",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "甘草",
+          "target": "海藻",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "甘草",
+          "target": "芫花",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "乌头",
+          "target": "半夏",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "乌头",
+          "target": "瓜蒌",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "乌头",
+          "target": "天花粉",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "乌头",
+          "target": "贝母",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "乌头",
+          "target": "川贝母",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "乌头",
+          "target": "浙贝母",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "乌头",
+          "target": "白蔹",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "乌头",
+          "target": "白及",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "川乌",
+          "target": "半夏",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "川乌",
+          "target": "瓜蒌",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "川乌",
+          "target": "天花粉",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "川乌",
+          "target": "贝母",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "川乌",
+          "target": "川贝母",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "川乌",
+          "target": "浙贝母",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "川乌",
+          "target": "白蔹",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "川乌",
+          "target": "白及",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "草乌",
+          "target": "半夏",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "草乌",
+          "target": "瓜蒌",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "草乌",
+          "target": "天花粉",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "草乌",
+          "target": "贝母",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "草乌",
+          "target": "川贝母",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "草乌",
+          "target": "浙贝母",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "草乌",
+          "target": "白蔹",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "草乌",
+          "target": "白及",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "附子",
+          "target": "半夏",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "附子",
+          "target": "瓜蒌",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "附子",
+          "target": "天花粉",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "附子",
+          "target": "贝母",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "附子",
+          "target": "川贝母",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "附子",
+          "target": "浙贝母",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "附子",
+          "target": "白蔹",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "附子",
+          "target": "白及",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "藜芦",
+          "target": "人参",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "藜芦",
+          "target": "西洋参",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "藜芦",
+          "target": "党参",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "藜芦",
+          "target": "沙参",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "藜芦",
+          "target": "南沙参",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "藜芦",
+          "target": "北沙参",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "藜芦",
+          "target": "丹参",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "藜芦",
+          "target": "玄参",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "藜芦",
+          "target": "苦参",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "藜芦",
+          "target": "细辛",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "藜芦",
+          "target": "芍药",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "藜芦",
+          "target": "赤芍",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "藜芦",
+          "target": "白芍",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "硫黄",
+          "target": "朴硝",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "硫黄",
+          "target": "芒硝",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "水银",
+          "target": "砒霜",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "狼毒",
+          "target": "密陀僧",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "巴豆",
+          "target": "牵牛",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "丁香",
+          "target": "郁金",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "芒硝",
+          "target": "三棱",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "牙硝",
+          "target": "三棱",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "川乌",
+          "target": "犀角",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "草乌",
+          "target": "犀角",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "乌头",
+          "target": "犀角",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "人参",
+          "target": "五灵脂",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "肉桂",
+          "target": "赤石脂",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        },
+        {
+          "source": "官桂",
+          "target": "赤石脂",
+          "relation": "mutually-exclusive",
+          "sign": -1
+        }
+      ],
+      "counts": {
+        "type_layer_attractive": 2,
+        "type_layer_mutex": 0,
+        "instance_layer_mutex": 63
+      }
+    }
+  }
+}

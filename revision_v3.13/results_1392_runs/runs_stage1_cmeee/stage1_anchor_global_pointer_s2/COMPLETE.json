@@ -1,0 +1,12 @@
+{
+  "id": "stage1_anchor_global_pointer_s2",
+  "done_at": "2026-12-07 06:32:54",
+  "best_epoch": 4,
+  "tau_star": 0.55,
+  "encoder": "hfl/chinese-macbert-base",
+  "encoder_revision": "a986e004d2a7f2a1c2f5a3edef4e20604a974ed1",
+  "is_stub": false,
+  "data_digest": "1008e7493f3954ae5df91a9997a23b82a9c755d588c58ea52f89f07c314bfff7",
+  "job_fingerprint": "77c28a4d8e72616c942b709bdc1af961a0cea48ac7e9a448ba1223b5e62db4ea",
+  "result_sha256": "de98151193b147f08eab80217f9f7d7e8a6cb7284adb991d89188ad34d483076"
+}

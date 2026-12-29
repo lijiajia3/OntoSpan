@@ -1,0 +1,26 @@
+{
+  "locked_preset": "rung5b_scaled_dot",
+  "stage1_flags": "--scale-logits",
+  "stage1_closure_flags": "--closure-scale-logits",
+  "lock_reason": "Selected highest unweighted mean dev_F1 across {Full-CMeEE, law:600, medical:600}: {'rung4_lmax25': 71.469, 'rung5a_lrhead1e4': 72.732, 'rung5b_scaled_dot': 76.142}.",
+  "candidate_mean_dev_f1": {
+    "rung4_lmax25": 71.469,
+    "rung5a_lrhead1e4": 72.732,
+    "rung5b_scaled_dot": 76.142
+  },
+  "locked_cmeee_dev_f1": 74.2828,
+  "best_anchor": "anchor_global_pointer",
+  "best_anchor_dev_f1": 74.3741,
+  "locked_dev_pr_ratio": 0.9834,
+  "h1_gate": "GO",
+  "h1_gate_checks": {
+    "within_3pt_of_best_anchor": true,
+    "dev_pr_ratio_in_0p8_1p25": true,
+    "abs_dev_f1_ge_50": true
+  },
+  "rung0_repro_audit": {
+    "legacy_v16_rung0_test_f1": 32.32,
+    "clean_v2_rung0_test_f1": 46.15,
+    "within_32p9_pm3": true
+  }
+}

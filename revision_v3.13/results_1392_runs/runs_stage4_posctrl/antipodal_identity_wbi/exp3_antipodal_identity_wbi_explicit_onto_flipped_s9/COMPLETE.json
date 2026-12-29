@@ -1,0 +1,12 @@
+{
+  "id": "exp3_antipodal_identity_wbi_explicit_onto_flipped_s9",
+  "done_at": "2026-12-08 00:02:50",
+  "best_epoch": 27,
+  "tau_star": 0.35,
+  "encoder": "planted_antipodal_encoder",
+  "encoder_revision": null,
+  "is_stub": true,
+  "data_digest": "b3af45239d86266e88128a563ba6914de0ed94af71b4b8cf8def7b6f692aa293",
+  "job_fingerprint": "e85c1d3960b54bdd5696fe2405c1d05689868d7748f27665313c6d584399db31",
+  "result_sha256": "71cc61677b23c643cd06b13d568fb9c8c6194f386f60e2e9a4f8e725b2a56d40"
+}

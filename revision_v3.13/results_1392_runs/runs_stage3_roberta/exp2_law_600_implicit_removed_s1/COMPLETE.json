@@ -1,0 +1,12 @@
+{
+  "id": "exp2_law_600_implicit_removed_s1",
+  "done_at": "2026-12-17 22:32:09",
+  "best_epoch": 21,
+  "tau_star": 0.55,
+  "encoder": "hfl/chinese-roberta-wwm-ext",
+  "encoder_revision": "5c58d0b8ec1d9014354d691c538661bf00bfdb44",
+  "is_stub": false,
+  "data_digest": "6fa04899e19685b5e662ee6a70c43bc0aca5f42fe464d8922309da8fc743771d",
+  "job_fingerprint": "6ebad565043965a95d51d0a1e442bd050aca2ad0c6b67ca27fc7aaaa6cfad7bb",
+  "result_sha256": "43a4f981d7b1477f4b26740e0d921ec8bb8159d4bbd4e84b9aa990f0cee4bd23"
+}

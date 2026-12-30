@@ -84,7 +84,7 @@
 
 \textbf{Submitted as a separate companion file to the revised manuscript.}
 
-This appendix lists the 63 instance-level TCM mutual-exclusion edges injected into OntoSpan. Chinese source names are paired with Hanyu Pinyin and a Latin pharmacognostic or common English identifier. The first 49 edges are the Cartesian expansions of the three traditional ``eighteen incompatibilities'' groups used by the implementation; the remaining 14 are the ``nineteen antagonisms'' pairs. The list documents model inputs and is not a recommendation for clinical use.
+This appendix lists the 63 instance-level TCM mutual-exclusion edges injected into OntoSpan. Chinese source names are paired with Hanyu Pinyin and a Latin pharmacognostic or common English identifier. The first 49 edges are the Cartesian expansions of the three traditional ``eighteen incompatibilities'' groups used by the implementation; the remaining 14 are encoded from the traditional ``nineteen antagonisms''. The list documents model inputs and is not a recommendation for clinical use.
 
 \subsection{A1. Eighteen incompatibilities: 49 expanded pairs}\label{a1-eighteen-incompatibilities-49-expanded-pairs}
 
@@ -148,6 +148,8 @@ This appendix lists the 63 instance-level TCM mutual-exclusion edges injected in
 
 \subsection{A2. Nineteen antagonisms: 14 encoded pairs}\label{a2-nineteen-antagonisms-14-encoded-pairs}
 
+The 14 encoded pairs in Section~A2 are those selected from the traditional Nineteen Antagonisms (Supplementary Material Section~S1).
+
 \begin{longtable}[]{@{}rll@{}}
 \toprule\noalign{}
 \# & Herb/mineral A: Chinese; Pinyin; Latin/English & Herb/mineral B: Chinese; Pinyin; Latin/English \\
@@ -186,6 +188,12 @@ The implementation constructs pairs 1--49 by expanding these three groups and th
   \{藜芦\} × \{人参, 西洋参, 党参, 沙参, 南沙参, 北沙参, 丹参, 玄参, 苦参, 细辛, 芍药, 赤芍, 白芍\}.
 \end{enumerate}
 
-This expansion yields 4 + 32 + 13 = 49 ``eighteen incompatibilities'' edges; adding the 14 ``nineteen antagonisms'' pairs yields 63 unique unordered edges.
+This expansion yields 4 + 32 + 13 = 49 ``eighteen incompatibilities'' edges; adding the 14 encoded pairs selected from the traditional Nineteen Antagonisms in Section~A2 (Supplementary Material Section~S1) yields 63 unique unordered edges.
+
+\subsection{A4. Source Authority \& Provenance Note}\label{a4-source-authority-and-provenance-note}
+
+The 49 expanded incompatibility pairs in Section~A1 and the 14 encoded pairs in Section~A2 (selected from the traditional Nineteen Antagonisms; Supplementary Material Section~S1) draw on official Chinese Pharmacopoeia (ChP~2020) compatibility lists and classical Nineteen Antagonisms compendia. Specifically, pairs~58--60, the three pairs involving rhinoceros horn (犀角; Xijiao, removed from the official Pharmacopoeia in 1993), stem from the traditional Nineteen Antagonisms literature rather than current ChP~2020 monographs.
+
+\textbf{Reference.} National Pharmacopoeia Commission, \emph{Pharmacopoeia of the People's Republic of China}, 2020 Edition, Volume~I, Beijing, China: China Medical Science Press, 2020.
 
 \end{document}

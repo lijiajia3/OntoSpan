@@ -1,409 +1,532 @@
 {
-  "medical": {
-    "full": {
-      "train": {
-        "sentences": 18400,
-        "total_mentions": 65630,
-        "type_me_total": 0,
-        "type_me_both_endpoints_present": 0,
-        "type_me_active_pairs": [],
-        "type_me_mentions": 0,
-        "type_me_mentions_pct": 0.0,
-        "inst_me_total": 8,
-        "inst_me_both_endpoints_exact": 4,
-        "inst_me_any_endpoint_exact": 8,
-        "inst_me_both_endpoints_substring": 4,
-        "inst_me_unique_concepts_exact": 11,
-        "inst_me_mentions_exact": 103,
-        "inst_me_mentions_exact_pct": 0.16,
-        "inst_me_mentions_substring": 110,
-        "parent_type_mentions": 4300,
-        "sentences_with_me_pair_cooccurrence": 1,
-        "attractive_type_edges_total": 2
-      },
-      "dev": {
-        "sentences": 2300,
-        "total_mentions": 8144,
-        "type_me_total": 0,
-        "type_me_both_endpoints_present": 0,
-        "type_me_active_pairs": [],
-        "type_me_mentions": 0,
-        "type_me_mentions_pct": 0.0,
-        "inst_me_total": 8,
-        "inst_me_both_endpoints_exact": 0,
-        "inst_me_any_endpoint_exact": 5,
-        "inst_me_both_endpoints_substring": 0,
-        "inst_me_unique_concepts_exact": 5,
-        "inst_me_mentions_exact": 12,
-        "inst_me_mentions_exact_pct": 0.15,
-        "inst_me_mentions_substring": 14,
-        "parent_type_mentions": 539,
-        "sentences_with_me_pair_cooccurrence": 0,
-        "attractive_type_edges_total": 2
-      },
-      "test": {
-        "sentences": 2300,
-        "total_mentions": 8322,
-        "type_me_total": 0,
-        "type_me_both_endpoints_present": 0,
-        "type_me_active_pairs": [],
-        "type_me_mentions": 0,
-        "type_me_mentions_pct": 0.0,
-        "inst_me_total": 8,
-        "inst_me_both_endpoints_exact": 1,
-        "inst_me_any_endpoint_exact": 5,
-        "inst_me_both_endpoints_substring": 1,
-        "inst_me_unique_concepts_exact": 5,
-        "inst_me_mentions_exact": 13,
-        "inst_me_mentions_exact_pct": 0.16,
-        "inst_me_mentions_substring": 13,
-        "parent_type_mentions": 531,
-        "sentences_with_me_pair_cooccurrence": 0,
-        "attractive_type_edges_total": 2
-      }
-    },
-    "capped": {
-      "train": {
-        "sentences": 600,
-        "total_mentions": 2192,
-        "type_me_total": 0,
-        "type_me_both_endpoints_present": 0,
-        "type_me_active_pairs": [],
-        "type_me_mentions": 0,
-        "type_me_mentions_pct": 0.0,
-        "inst_me_total": 8,
-        "inst_me_both_endpoints_exact": 0,
-        "inst_me_any_endpoint_exact": 4,
-        "inst_me_both_endpoints_substring": 0,
-        "inst_me_unique_concepts_exact": 4,
-        "inst_me_mentions_exact": 5,
-        "inst_me_mentions_exact_pct": 0.23,
-        "inst_me_mentions_substring": 5,
-        "parent_type_mentions": 142,
-        "sentences_with_me_pair_cooccurrence": 0,
-        "attractive_type_edges_total": 2
-      },
-      "dev": {
-        "sentences": 100,
-        "total_mentions": 282,
-        "type_me_total": 0,
-        "type_me_both_endpoints_present": 0,
-        "type_me_active_pairs": [],
-        "type_me_mentions": 0,
-        "type_me_mentions_pct": 0.0,
-        "inst_me_total": 8,
-        "inst_me_both_endpoints_exact": 0,
-        "inst_me_any_endpoint_exact": 0,
-        "inst_me_both_endpoints_substring": 0,
-        "inst_me_unique_concepts_exact": 0,
-        "inst_me_mentions_exact": 0,
-        "inst_me_mentions_exact_pct": 0.0,
-        "inst_me_mentions_substring": 0,
-        "parent_type_mentions": 22,
-        "sentences_with_me_pair_cooccurrence": 0,
-        "attractive_type_edges_total": 2
-      },
-      "test": {
-        "sentences": 300,
-        "total_mentions": 1106,
-        "type_me_total": 0,
-        "type_me_both_endpoints_present": 0,
-        "type_me_active_pairs": [],
-        "type_me_mentions": 0,
-        "type_me_mentions_pct": 0.0,
-        "inst_me_total": 8,
-        "inst_me_both_endpoints_exact": 0,
-        "inst_me_any_endpoint_exact": 1,
-        "inst_me_both_endpoints_substring": 0,
-        "inst_me_unique_concepts_exact": 1,
-        "inst_me_mentions_exact": 2,
-        "inst_me_mentions_exact_pct": 0.18,
-        "inst_me_mentions_substring": 2,
-        "parent_type_mentions": 67,
-        "sentences_with_me_pair_cooccurrence": 0,
-        "attractive_type_edges_total": 2
-      }
-    }
+  "schema_version": "v3.13",
+  "osf_doi": "10.17605/OSF.IO/V6D2P",
+  "manuscript_tables": [
+    "Table II",
+    "Table III",
+    "Supplementary Tables S1-S3, S5"
+  ],
+  "notes": {
+    "me_mentions_exact": "For instance-level domains (medical, tcm), counts parent-class mentions whose exact surface form matches an ME anchor string. For law (type-level ME), counts gold mentions belonging to active type-level ME endpoint types (suspect, victim).",
+    "co_occurring_sents": "Counts sentences containing both endpoints of at least one ME pair (active type-level pair for law; exact parent-class anchor pair for medical and tcm).",
+    "clean_medical_split": "Clean gold-only CMeEE-V2 split (15,000/2,500/2,500, zero text overlap, 68/7/11 verified empty sentences); replaces the legacy contaminated 18,400/2,300/2,300 split archived in legacy_round1/."
   },
-  "tcm": {
-    "full": {
-      "train": {
-        "sentences": 5580,
-        "total_mentions": 37236,
-        "type_me_total": 0,
-        "type_me_both_endpoints_present": 0,
-        "type_me_active_pairs": [],
-        "type_me_mentions": 0,
-        "type_me_mentions_pct": 0.0,
-        "inst_me_total": 63,
-        "inst_me_both_endpoints_exact": 17,
-        "inst_me_any_endpoint_exact": 52,
-        "inst_me_both_endpoints_substring": 17,
-        "inst_me_unique_concepts_exact": 31,
-        "inst_me_mentions_exact": 1621,
-        "inst_me_mentions_exact_pct": 4.35,
-        "inst_me_mentions_substring": 1691,
-        "parent_type_mentions": 10268,
-        "sentences_with_me_pair_cooccurrence": 15,
-        "attractive_type_edges_total": 2
-      },
-      "dev": {
-        "sentences": 619,
-        "total_mentions": 4026,
-        "type_me_total": 0,
-        "type_me_both_endpoints_present": 0,
-        "type_me_active_pairs": [],
-        "type_me_mentions": 0,
-        "type_me_mentions_pct": 0.0,
-        "inst_me_total": 63,
-        "inst_me_both_endpoints_exact": 6,
-        "inst_me_any_endpoint_exact": 44,
-        "inst_me_both_endpoints_substring": 6,
-        "inst_me_unique_concepts_exact": 23,
-        "inst_me_mentions_exact": 156,
-        "inst_me_mentions_exact_pct": 3.87,
-        "inst_me_mentions_substring": 162,
-        "parent_type_mentions": 1002,
-        "sentences_with_me_pair_cooccurrence": 1,
-        "attractive_type_edges_total": 2
-      },
-      "test": {
-        "sentences": 1517,
-        "total_mentions": 9298,
-        "type_me_total": 0,
-        "type_me_both_endpoints_present": 0,
-        "type_me_active_pairs": [],
-        "type_me_mentions": 0,
-        "type_me_mentions_pct": 0.0,
-        "inst_me_total": 63,
-        "inst_me_both_endpoints_exact": 10,
-        "inst_me_any_endpoint_exact": 47,
-        "inst_me_both_endpoints_substring": 10,
-        "inst_me_unique_concepts_exact": 27,
-        "inst_me_mentions_exact": 359,
-        "inst_me_mentions_exact_pct": 3.86,
-        "inst_me_mentions_substring": 372,
-        "parent_type_mentions": 2347,
-        "sentences_with_me_pair_cooccurrence": 3,
-        "attractive_type_edges_total": 2
+  "domains": {
+    "law": {
+      "corpus": "CAIL2021 (xxcq)",
+      "ontology_granularity": "type-level ME",
+      "parent_class": null,
+      "signed_unbalanced_triangles": 0,
+      "type_me_pairs_total": 3,
+      "inst_me_pairs_total": 0,
+      "unique_anchors_total": 0,
+      "attractive_related_to_edges_total": 2,
+      "splits": {
+        "train": {
+          "sentences": 4198,
+          "empty_sentences": 146,
+          "gold_mentions": 21149,
+          "me_mentions_exact": 7467,
+          "me_share_pct": 35.31,
+          "co_occurring_sents": 1581,
+          "me_pairs_total": 3,
+          "me_pairs_both_endpoints_present": 1,
+          "me_pairs_both_endpoints_ratio": "1/3",
+          "me_pairs_any_endpoint_present": 1,
+          "me_pairs_both_endpoints_list": [
+            [
+              "犯罪嫌疑人",
+              "受害人"
+            ]
+          ],
+          "unique_anchors_total": 0,
+          "unique_anchors_present": 0,
+          "unique_anchors_ratio": "0/0",
+          "unique_anchors_present_list": [],
+          "parent_type_mentions": 0,
+          "inst_me_mentions_substring": 0,
+          "split_sha256": "9aa4eba5514f4aa4ede21070cc900f0ac991d02b23497f4904a1fb682b9815b2"
+        },
+        "dev": {
+          "sentences": 525,
+          "empty_sentences": 20,
+          "gold_mentions": 2821,
+          "me_mentions_exact": 1081,
+          "me_share_pct": 38.32,
+          "co_occurring_sents": 221,
+          "me_pairs_total": 3,
+          "me_pairs_both_endpoints_present": 1,
+          "me_pairs_both_endpoints_ratio": "1/3",
+          "me_pairs_any_endpoint_present": 1,
+          "me_pairs_both_endpoints_list": [
+            [
+              "犯罪嫌疑人",
+              "受害人"
+            ]
+          ],
+          "unique_anchors_total": 0,
+          "unique_anchors_present": 0,
+          "unique_anchors_ratio": "0/0",
+          "unique_anchors_present_list": [],
+          "parent_type_mentions": 0,
+          "inst_me_mentions_substring": 0,
+          "split_sha256": "a71883e42f7e82c0ae82840c95d15a633367222cfcb3574b28106ecc55614ff9"
+        },
+        "test": {
+          "sentences": 524,
+          "empty_sentences": 20,
+          "gold_mentions": 2691,
+          "me_mentions_exact": 1023,
+          "me_share_pct": 38.02,
+          "co_occurring_sents": 206,
+          "me_pairs_total": 3,
+          "me_pairs_both_endpoints_present": 1,
+          "me_pairs_both_endpoints_ratio": "1/3",
+          "me_pairs_any_endpoint_present": 1,
+          "me_pairs_both_endpoints_list": [
+            [
+              "犯罪嫌疑人",
+              "受害人"
+            ]
+          ],
+          "unique_anchors_total": 0,
+          "unique_anchors_present": 0,
+          "unique_anchors_ratio": "0/0",
+          "unique_anchors_present_list": [],
+          "parent_type_mentions": 0,
+          "inst_me_mentions_substring": 0,
+          "split_sha256": "6434af6e06a721283c356aa9177531779d8ade8b821d51d1379bf9dbf2b2deb5"
+        }
       }
     },
-    "capped": {
-      "train": {
-        "sentences": 600,
-        "total_mentions": 4175,
-        "type_me_total": 0,
-        "type_me_both_endpoints_present": 0,
-        "type_me_active_pairs": [],
-        "type_me_mentions": 0,
-        "type_me_mentions_pct": 0.0,
-        "inst_me_total": 63,
-        "inst_me_both_endpoints_exact": 11,
-        "inst_me_any_endpoint_exact": 47,
-        "inst_me_both_endpoints_substring": 11,
-        "inst_me_unique_concepts_exact": 24,
-        "inst_me_mentions_exact": 180,
-        "inst_me_mentions_exact_pct": 4.31,
-        "inst_me_mentions_substring": 185,
-        "parent_type_mentions": 1130,
-        "sentences_with_me_pair_cooccurrence": 2,
-        "attractive_type_edges_total": 2
-      },
-      "dev": {
-        "sentences": 100,
-        "total_mentions": 670,
-        "type_me_total": 0,
-        "type_me_both_endpoints_present": 0,
-        "type_me_active_pairs": [],
-        "type_me_mentions": 0,
-        "type_me_mentions_pct": 0.0,
-        "inst_me_total": 63,
-        "inst_me_both_endpoints_exact": 1,
-        "inst_me_any_endpoint_exact": 24,
-        "inst_me_both_endpoints_substring": 2,
-        "inst_me_unique_concepts_exact": 10,
-        "inst_me_mentions_exact": 16,
-        "inst_me_mentions_exact_pct": 2.39,
-        "inst_me_mentions_substring": 18,
-        "parent_type_mentions": 148,
-        "sentences_with_me_pair_cooccurrence": 1,
-        "attractive_type_edges_total": 2
-      },
-      "test": {
-        "sentences": 300,
-        "total_mentions": 1880,
-        "type_me_total": 0,
-        "type_me_both_endpoints_present": 0,
-        "type_me_active_pairs": [],
-        "type_me_mentions": 0,
-        "type_me_mentions_pct": 0.0,
-        "inst_me_total": 63,
-        "inst_me_both_endpoints_exact": 4,
-        "inst_me_any_endpoint_exact": 38,
-        "inst_me_both_endpoints_substring": 4,
-        "inst_me_unique_concepts_exact": 18,
-        "inst_me_mentions_exact": 87,
-        "inst_me_mentions_exact_pct": 4.63,
-        "inst_me_mentions_substring": 92,
-        "parent_type_mentions": 507,
-        "sentences_with_me_pair_cooccurrence": 2,
-        "attractive_type_edges_total": 2
-      }
-    }
-  },
-  "law": {
-    "full": {
-      "train": {
-        "sentences": 4198,
-        "total_mentions": 21149,
-        "type_me_total": 3,
-        "type_me_both_endpoints_present": 1,
-        "type_me_active_pairs": [
-          [
-            "犯罪嫌疑人",
-            "受害人"
-          ]
-        ],
-        "type_me_mentions": 7467,
-        "type_me_mentions_pct": 35.31,
-        "inst_me_total": 0,
-        "inst_me_both_endpoints_exact": 0,
-        "inst_me_any_endpoint_exact": 0,
-        "inst_me_both_endpoints_substring": 0,
-        "inst_me_unique_concepts_exact": 0,
-        "inst_me_mentions_exact": 0,
-        "inst_me_mentions_exact_pct": 0.0,
-        "inst_me_mentions_substring": 0,
-        "parent_type_mentions": 0,
-        "sentences_with_me_pair_cooccurrence": 1581,
-        "attractive_type_edges_total": 2
-      },
-      "dev": {
-        "sentences": 525,
-        "total_mentions": 2821,
-        "type_me_total": 3,
-        "type_me_both_endpoints_present": 1,
-        "type_me_active_pairs": [
-          [
-            "犯罪嫌疑人",
-            "受害人"
-          ]
-        ],
-        "type_me_mentions": 1081,
-        "type_me_mentions_pct": 38.32,
-        "inst_me_total": 0,
-        "inst_me_both_endpoints_exact": 0,
-        "inst_me_any_endpoint_exact": 0,
-        "inst_me_both_endpoints_substring": 0,
-        "inst_me_unique_concepts_exact": 0,
-        "inst_me_mentions_exact": 0,
-        "inst_me_mentions_exact_pct": 0.0,
-        "inst_me_mentions_substring": 0,
-        "parent_type_mentions": 0,
-        "sentences_with_me_pair_cooccurrence": 221,
-        "attractive_type_edges_total": 2
-      },
-      "test": {
-        "sentences": 524,
-        "total_mentions": 2691,
-        "type_me_total": 3,
-        "type_me_both_endpoints_present": 1,
-        "type_me_active_pairs": [
-          [
-            "犯罪嫌疑人",
-            "受害人"
-          ]
-        ],
-        "type_me_mentions": 1023,
-        "type_me_mentions_pct": 38.02,
-        "inst_me_total": 0,
-        "inst_me_both_endpoints_exact": 0,
-        "inst_me_any_endpoint_exact": 0,
-        "inst_me_both_endpoints_substring": 0,
-        "inst_me_unique_concepts_exact": 0,
-        "inst_me_mentions_exact": 0,
-        "inst_me_mentions_exact_pct": 0.0,
-        "inst_me_mentions_substring": 0,
-        "parent_type_mentions": 0,
-        "sentences_with_me_pair_cooccurrence": 206,
-        "attractive_type_edges_total": 2
+    "medical": {
+      "corpus": "CMeEE-V2 (clean gold-only 15,000/2,500/2,500)",
+      "ontology_granularity": "instance-level ME",
+      "parent_class": "药物",
+      "signed_unbalanced_triangles": 8,
+      "type_me_pairs_total": 0,
+      "inst_me_pairs_total": 8,
+      "unique_anchors_total": 14,
+      "attractive_related_to_edges_total": 2,
+      "splits": {
+        "train": {
+          "sentences": 15000,
+          "empty_sentences": 68,
+          "gold_mentions": 82649,
+          "me_mentions_exact": 96,
+          "me_share_pct": 0.12,
+          "co_occurring_sents": 0,
+          "me_pairs_total": 8,
+          "me_pairs_both_endpoints_present": 4,
+          "me_pairs_both_endpoints_ratio": "4/8",
+          "me_pairs_any_endpoint_present": 7,
+          "me_pairs_both_endpoints_list": [
+            [
+              "华法林",
+              "阿司匹林"
+            ],
+            [
+              "螺内酯",
+              "氯化钾"
+            ],
+            [
+              "地高辛",
+              "胺碘酮"
+            ],
+            [
+              "甲氨蝶呤",
+              "复方新诺明"
+            ]
+          ],
+          "unique_anchors_total": 14,
+          "unique_anchors_present": 10,
+          "unique_anchors_ratio": "10/14",
+          "unique_anchors_present_list": [
+            "克拉霉素",
+            "华法林",
+            "地高辛",
+            "复方新诺明",
+            "氯化钾",
+            "甲氨蝶呤",
+            "红霉素",
+            "胺碘酮",
+            "螺内酯",
+            "阿司匹林"
+          ],
+          "parent_type_mentions": 4379,
+          "inst_me_mentions_substring": 101,
+          "split_sha256": "8040cc4d6dca55607ad7965fef819228183debbb14dcbbba7b7810b71c4693de"
+        },
+        "dev": {
+          "sentences": 2500,
+          "empty_sentences": 7,
+          "gold_mentions": 12981,
+          "me_mentions_exact": 16,
+          "me_share_pct": 0.12,
+          "co_occurring_sents": 0,
+          "me_pairs_total": 8,
+          "me_pairs_both_endpoints_present": 2,
+          "me_pairs_both_endpoints_ratio": "2/8",
+          "me_pairs_any_endpoint_present": 6,
+          "me_pairs_both_endpoints_list": [
+            [
+              "华法林",
+              "阿司匹林"
+            ],
+            [
+              "螺内酯",
+              "氯化钾"
+            ]
+          ],
+          "unique_anchors_total": 14,
+          "unique_anchors_present": 7,
+          "unique_anchors_ratio": "7/14",
+          "unique_anchors_present_list": [
+            "华法林",
+            "地高辛",
+            "氟西汀",
+            "氯化钾",
+            "红霉素",
+            "螺内酯",
+            "阿司匹林"
+          ],
+          "parent_type_mentions": 856,
+          "inst_me_mentions_substring": 18,
+          "split_sha256": "4ccdbbaf2ea33ff763b250d2f4dd1cdca322659b725f4611cb95ba4cd7ef7262"
+        },
+        "test": {
+          "sentences": 2500,
+          "empty_sentences": 11,
+          "gold_mentions": 13100,
+          "me_mentions_exact": 14,
+          "me_share_pct": 0.11,
+          "co_occurring_sents": 0,
+          "me_pairs_total": 8,
+          "me_pairs_both_endpoints_present": 3,
+          "me_pairs_both_endpoints_ratio": "3/8",
+          "me_pairs_any_endpoint_present": 6,
+          "me_pairs_both_endpoints_list": [
+            [
+              "华法林",
+              "阿司匹林"
+            ],
+            [
+              "螺内酯",
+              "氯化钾"
+            ],
+            [
+              "地高辛",
+              "胺碘酮"
+            ]
+          ],
+          "unique_anchors_total": 14,
+          "unique_anchors_present": 8,
+          "unique_anchors_ratio": "8/14",
+          "unique_anchors_present_list": [
+            "华法林",
+            "地高辛",
+            "复方新诺明",
+            "氯化钾",
+            "红霉素",
+            "胺碘酮",
+            "螺内酯",
+            "阿司匹林"
+          ],
+          "parent_type_mentions": 710,
+          "inst_me_mentions_substring": 16,
+          "split_sha256": "ea1349129dc09f2059c4ce2194c389c75a39543a28ca3927d0472c4aea0c78a1"
+        }
       }
     },
-    "capped": {
-      "train": {
-        "sentences": 600,
-        "total_mentions": 2993,
-        "type_me_total": 3,
-        "type_me_both_endpoints_present": 1,
-        "type_me_active_pairs": [
-          [
-            "犯罪嫌疑人",
-            "受害人"
-          ]
-        ],
-        "type_me_mentions": 1073,
-        "type_me_mentions_pct": 35.85,
-        "inst_me_total": 0,
-        "inst_me_both_endpoints_exact": 0,
-        "inst_me_any_endpoint_exact": 0,
-        "inst_me_both_endpoints_substring": 0,
-        "inst_me_unique_concepts_exact": 0,
-        "inst_me_mentions_exact": 0,
-        "inst_me_mentions_exact_pct": 0.0,
-        "inst_me_mentions_substring": 0,
-        "parent_type_mentions": 0,
-        "sentences_with_me_pair_cooccurrence": 226,
-        "attractive_type_edges_total": 2
-      },
-      "dev": {
-        "sentences": 100,
-        "total_mentions": 599,
-        "type_me_total": 3,
-        "type_me_both_endpoints_present": 1,
-        "type_me_active_pairs": [
-          [
-            "犯罪嫌疑人",
-            "受害人"
-          ]
-        ],
-        "type_me_mentions": 240,
-        "type_me_mentions_pct": 40.07,
-        "inst_me_total": 0,
-        "inst_me_both_endpoints_exact": 0,
-        "inst_me_any_endpoint_exact": 0,
-        "inst_me_both_endpoints_substring": 0,
-        "inst_me_unique_concepts_exact": 0,
-        "inst_me_mentions_exact": 0,
-        "inst_me_mentions_exact_pct": 0.0,
-        "inst_me_mentions_substring": 0,
-        "parent_type_mentions": 0,
-        "sentences_with_me_pair_cooccurrence": 47,
-        "attractive_type_edges_total": 2
-      },
-      "test": {
-        "sentences": 300,
-        "total_mentions": 1482,
-        "type_me_total": 3,
-        "type_me_both_endpoints_present": 1,
-        "type_me_active_pairs": [
-          [
-            "犯罪嫌疑人",
-            "受害人"
-          ]
-        ],
-        "type_me_mentions": 574,
-        "type_me_mentions_pct": 38.73,
-        "inst_me_total": 0,
-        "inst_me_both_endpoints_exact": 0,
-        "inst_me_any_endpoint_exact": 0,
-        "inst_me_both_endpoints_substring": 0,
-        "inst_me_unique_concepts_exact": 0,
-        "inst_me_mentions_exact": 0,
-        "inst_me_mentions_exact_pct": 0.0,
-        "inst_me_mentions_substring": 0,
-        "parent_type_mentions": 0,
-        "sentences_with_me_pair_cooccurrence": 111,
-        "attractive_type_edges_total": 2
+    "tcm": {
+      "corpus": "MC-TCMNER",
+      "ontology_granularity": "instance-level ME",
+      "parent_class": "中药",
+      "signed_unbalanced_triangles": 63,
+      "type_me_pairs_total": 0,
+      "inst_me_pairs_total": 63,
+      "unique_anchors_total": 49,
+      "attractive_related_to_edges_total": 2,
+      "splits": {
+        "train": {
+          "sentences": 5579,
+          "empty_sentences": 663,
+          "gold_mentions": 37223,
+          "me_mentions_exact": 1621,
+          "me_share_pct": 4.35,
+          "co_occurring_sents": 15,
+          "me_pairs_total": 63,
+          "me_pairs_both_endpoints_present": 17,
+          "me_pairs_both_endpoints_ratio": "17/63",
+          "me_pairs_any_endpoint_present": 52,
+          "me_pairs_both_endpoints_list": [
+            [
+              "甘草",
+              "甘遂"
+            ],
+            [
+              "甘草",
+              "大戟"
+            ],
+            [
+              "甘草",
+              "海藻"
+            ],
+            [
+              "川乌",
+              "半夏"
+            ],
+            [
+              "川乌",
+              "瓜蒌"
+            ],
+            [
+              "川乌",
+              "天花粉"
+            ],
+            [
+              "川乌",
+              "贝母"
+            ],
+            [
+              "川乌",
+              "白及"
+            ],
+            [
+              "附子",
+              "半夏"
+            ],
+            [
+              "附子",
+              "瓜蒌"
+            ],
+            [
+              "附子",
+              "天花粉"
+            ],
+            [
+              "附子",
+              "贝母"
+            ],
+            [
+              "附子",
+              "白及"
+            ],
+            [
+              "丁香",
+              "郁金"
+            ],
+            [
+              "芒硝",
+              "三棱"
+            ],
+            [
+              "川乌",
+              "犀角"
+            ],
+            [
+              "人参",
+              "五灵脂"
+            ]
+          ],
+          "unique_anchors_total": 49,
+          "unique_anchors_present": 31,
+          "unique_anchors_ratio": "31/49",
+          "unique_anchors_present_list": [
+            "丁香",
+            "三棱",
+            "丹参",
+            "五灵脂",
+            "人参",
+            "党参",
+            "半夏",
+            "大戟",
+            "天花粉",
+            "川乌",
+            "巴豆",
+            "朴硝",
+            "沙参",
+            "海藻",
+            "犀角",
+            "玄参",
+            "瓜蒌",
+            "甘草",
+            "甘遂",
+            "白及",
+            "白芍",
+            "细辛",
+            "肉桂",
+            "芍药",
+            "芒硝",
+            "苦参",
+            "西洋参",
+            "贝母",
+            "赤芍",
+            "郁金",
+            "附子"
+          ],
+          "parent_type_mentions": 10268,
+          "inst_me_mentions_substring": 1691,
+          "split_sha256": "f90fdd10c7e27ae0dbf3465c2700c0eaa0c7ca60f625d0dace0bea3f1c2d0341"
+        },
+        "dev": {
+          "sentences": 619,
+          "empty_sentences": 70,
+          "gold_mentions": 4026,
+          "me_mentions_exact": 156,
+          "me_share_pct": 3.87,
+          "co_occurring_sents": 1,
+          "me_pairs_total": 63,
+          "me_pairs_both_endpoints_present": 6,
+          "me_pairs_both_endpoints_ratio": "6/63",
+          "me_pairs_any_endpoint_present": 44,
+          "me_pairs_both_endpoints_list": [
+            [
+              "附子",
+              "半夏"
+            ],
+            [
+              "附子",
+              "瓜蒌"
+            ],
+            [
+              "附子",
+              "天花粉"
+            ],
+            [
+              "附子",
+              "贝母"
+            ],
+            [
+              "芒硝",
+              "三棱"
+            ],
+            [
+              "人参",
+              "五灵脂"
+            ]
+          ],
+          "unique_anchors_total": 49,
+          "unique_anchors_present": 23,
+          "unique_anchors_ratio": "23/49",
+          "unique_anchors_present_list": [
+            "三棱",
+            "丹参",
+            "五灵脂",
+            "人参",
+            "党参",
+            "半夏",
+            "天花粉",
+            "沙参",
+            "犀角",
+            "玄参",
+            "瓜蒌",
+            "甘草",
+            "白芍",
+            "细辛",
+            "肉桂",
+            "芍药",
+            "芒硝",
+            "苦参",
+            "西洋参",
+            "贝母",
+            "赤芍",
+            "郁金",
+            "附子"
+          ],
+          "parent_type_mentions": 1002,
+          "inst_me_mentions_substring": 162,
+          "split_sha256": "6e313db909681ce7f90dc473ae76712b2de5608144da89ad2d064f8a148b1231"
+        },
+        "test": {
+          "sentences": 1517,
+          "empty_sentences": 192,
+          "gold_mentions": 9298,
+          "me_mentions_exact": 359,
+          "me_share_pct": 3.86,
+          "co_occurring_sents": 3,
+          "me_pairs_total": 63,
+          "me_pairs_both_endpoints_present": 10,
+          "me_pairs_both_endpoints_ratio": "10/63",
+          "me_pairs_any_endpoint_present": 47,
+          "me_pairs_both_endpoints_list": [
+            [
+              "甘草",
+              "大戟"
+            ],
+            [
+              "甘草",
+              "海藻"
+            ],
+            [
+              "附子",
+              "半夏"
+            ],
+            [
+              "附子",
+              "瓜蒌"
+            ],
+            [
+              "附子",
+              "天花粉"
+            ],
+            [
+              "附子",
+              "贝母"
+            ],
+            [
+              "附子",
+              "白及"
+            ],
+            [
+              "丁香",
+              "郁金"
+            ],
+            [
+              "芒硝",
+              "三棱"
+            ],
+            [
+              "人参",
+              "五灵脂"
+            ]
+          ],
+          "unique_anchors_total": 49,
+          "unique_anchors_present": 27,
+          "unique_anchors_ratio": "27/49",
+          "unique_anchors_present_list": [
+            "丁香",
+            "三棱",
+            "丹参",
+            "五灵脂",
+            "人参",
+            "党参",
+            "半夏",
+            "大戟",
+            "天花粉",
+            "沙参",
+            "海藻",
+            "犀角",
+            "玄参",
+            "瓜蒌",
+            "甘草",
+            "白及",
+            "白芍",
+            "细辛",
+            "肉桂",
+            "芍药",
+            "芒硝",
+            "苦参",
+            "西洋参",
+            "贝母",
+            "赤芍",
+            "郁金",
+            "附子"
+          ],
+          "parent_type_mentions": 2347,
+          "inst_me_mentions_substring": 372,
+          "split_sha256": "be7b0cc81246215cc9aa1375753c6502a5dd97f0b346fdea8733445f5867de5b"
+        }
       }
     }
   }

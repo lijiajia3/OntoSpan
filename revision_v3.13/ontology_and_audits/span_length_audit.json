@@ -1,1158 +1,1028 @@
 {
-  "medical": {
-    "full": {
-      "train": {
-        "sentences": 18400,
-        "total_mentions": 65630,
-        "gt10": 4063,
-        "gt10_pct": 6.19,
-        "gt15": 1727,
-        "gt15_pct": 2.63,
-        "gt20": 865,
-        "gt20_pct": 1.32,
-        "trunc160": 909,
-        "trunc160_pct": 1.39,
-        "max_len": 96,
-        "per_type": {
-          "临床表现": {
-            "total": 13014,
-            "gt10": 2036,
-            "gt10_pct": 15.64,
-            "gt20": 515
-          },
-          "疾病": {
-            "total": 16594,
-            "gt10": 945,
-            "gt10_pct": 5.69,
-            "gt20": 189
-          },
-          "医疗程序": {
-            "total": 6698,
-            "gt10": 411,
-            "gt10_pct": 6.14,
-            "gt20": 70
-          },
-          "身体部位": {
-            "total": 18956,
-            "gt10": 332,
-            "gt10_pct": 1.75,
-            "gt20": 40
-          },
-          "药物": {
-            "total": 4300,
-            "gt10": 150,
-            "gt10_pct": 3.49,
-            "gt20": 16
-          },
-          "检验项目": {
-            "total": 2779,
-            "gt10": 86,
-            "gt10_pct": 3.09,
-            "gt20": 17
-          },
-          "微生物": {
-            "total": 2002,
-            "gt10": 57,
-            "gt10_pct": 2.85,
-            "gt20": 12
-          },
-          "医疗设备": {
-            "total": 905,
-            "gt10": 45,
-            "gt10_pct": 4.97,
-            "gt20": 6
-          },
-          "科室": {
-            "total": 382,
-            "gt10": 1,
-            "gt10_pct": 0.26,
-            "gt20": 0
-          }
-        }
-      },
-      "dev": {
-        "sentences": 2300,
-        "total_mentions": 8144,
-        "gt10": 521,
-        "gt10_pct": 6.4,
-        "gt15": 243,
-        "gt15_pct": 2.98,
-        "gt20": 106,
-        "gt20_pct": 1.3,
-        "trunc160": 122,
-        "trunc160_pct": 1.5,
-        "max_len": 114,
-        "per_type": {
-          "临床表现": {
-            "total": 1670,
-            "gt10": 260,
-            "gt10_pct": 15.57,
-            "gt20": 56
-          },
-          "疾病": {
-            "total": 2040,
-            "gt10": 137,
-            "gt10_pct": 6.72,
-            "gt20": 31
-          },
-          "医疗程序": {
-            "total": 818,
-            "gt10": 42,
-            "gt10_pct": 5.13,
-            "gt20": 8
-          },
-          "药物": {
-            "total": 539,
-            "gt10": 26,
-            "gt10_pct": 4.82,
-            "gt20": 1
-          },
-          "身体部位": {
-            "total": 2308,
-            "gt10": 21,
-            "gt10_pct": 0.91,
-            "gt20": 2
-          },
-          "检验项目": {
-            "total": 388,
-            "gt10": 21,
-            "gt10_pct": 5.41,
-            "gt20": 4
-          },
-          "医疗设备": {
-            "total": 122,
-            "gt10": 8,
-            "gt10_pct": 6.56,
-            "gt20": 2
-          },
-          "微生物": {
-            "total": 212,
-            "gt10": 6,
-            "gt10_pct": 2.83,
-            "gt20": 2
-          },
-          "科室": {
-            "total": 47,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
-        }
-      },
-      "test": {
-        "sentences": 2300,
-        "total_mentions": 8322,
-        "gt10": 505,
-        "gt10_pct": 6.07,
-        "gt15": 221,
-        "gt15_pct": 2.66,
-        "gt20": 101,
-        "gt20_pct": 1.21,
-        "trunc160": 166,
-        "trunc160_pct": 1.99,
-        "max_len": 58,
-        "per_type": {
-          "临床表现": {
-            "total": 1715,
-            "gt10": 246,
-            "gt10_pct": 14.34,
-            "gt20": 54
-          },
-          "疾病": {
-            "total": 2144,
-            "gt10": 104,
-            "gt10_pct": 4.85,
-            "gt20": 13
-          },
-          "医疗程序": {
-            "total": 873,
-            "gt10": 58,
-            "gt10_pct": 6.64,
-            "gt20": 16
-          },
-          "身体部位": {
-            "total": 2316,
-            "gt10": 35,
-            "gt10_pct": 1.51,
-            "gt20": 6
-          },
-          "检验项目": {
-            "total": 337,
-            "gt10": 23,
-            "gt10_pct": 6.82,
-            "gt20": 7
-          },
-          "药物": {
-            "total": 531,
-            "gt10": 19,
-            "gt10_pct": 3.58,
-            "gt20": 2
-          },
-          "微生物": {
-            "total": 278,
-            "gt10": 13,
-            "gt10_pct": 4.68,
-            "gt20": 2
-          },
-          "医疗设备": {
-            "total": 99,
-            "gt10": 7,
-            "gt10_pct": 7.07,
-            "gt20": 1
-          },
-          "科室": {
-            "total": 29,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
-        }
-      }
-    },
-    "capped": {
-      "train": {
-        "sentences": 600,
-        "total_mentions": 2192,
-        "gt10": 112,
-        "gt10_pct": 5.11,
-        "gt15": 49,
-        "gt15_pct": 2.24,
-        "gt20": 29,
-        "gt20_pct": 1.32,
-        "trunc160": 25,
-        "trunc160_pct": 1.14,
-        "max_len": 91,
-        "per_type": {
-          "临床表现": {
-            "total": 467,
-            "gt10": 63,
-            "gt10_pct": 13.49,
-            "gt20": 21
-          },
-          "疾病": {
-            "total": 501,
-            "gt10": 25,
-            "gt10_pct": 4.99,
-            "gt20": 6
-          },
-          "身体部位": {
-            "total": 658,
-            "gt10": 11,
-            "gt10_pct": 1.67,
-            "gt20": 0
-          },
-          "医疗程序": {
-            "total": 244,
-            "gt10": 9,
-            "gt10_pct": 3.69,
-            "gt20": 2
-          },
-          "药物": {
-            "total": 142,
-            "gt10": 2,
-            "gt10_pct": 1.41,
-            "gt20": 0
-          },
-          "微生物": {
-            "total": 63,
-            "gt10": 1,
-            "gt10_pct": 1.59,
-            "gt20": 0
-          },
-          "医疗设备": {
-            "total": 34,
-            "gt10": 1,
-            "gt10_pct": 2.94,
-            "gt20": 0
-          },
-          "科室": {
-            "total": 15,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "检验项目": {
-            "total": 68,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
-        }
-      },
-      "dev": {
-        "sentences": 100,
-        "total_mentions": 282,
-        "gt10": 20,
-        "gt10_pct": 7.09,
-        "gt15": 8,
-        "gt15_pct": 2.84,
-        "gt20": 5,
-        "gt20_pct": 1.77,
-        "trunc160": 3,
-        "trunc160_pct": 1.06,
-        "max_len": 38,
-        "per_type": {
-          "临床表现": {
-            "total": 39,
-            "gt10": 6,
-            "gt10_pct": 15.38,
-            "gt20": 1
-          },
-          "疾病": {
-            "total": 85,
-            "gt10": 5,
-            "gt10_pct": 5.88,
-            "gt20": 0
-          },
-          "检验项目": {
-            "total": 21,
-            "gt10": 5,
-            "gt10_pct": 23.81,
-            "gt20": 3
-          },
-          "身体部位": {
-            "total": 81,
-            "gt10": 2,
-            "gt10_pct": 2.47,
-            "gt20": 1
-          },
-          "药物": {
-            "total": 22,
-            "gt10": 1,
-            "gt10_pct": 4.55,
-            "gt20": 0
-          },
-          "医疗程序": {
-            "total": 27,
-            "gt10": 1,
-            "gt10_pct": 3.7,
-            "gt20": 0
-          },
-          "微生物": {
-            "total": 7,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
-        }
-      },
-      "test": {
-        "sentences": 300,
-        "total_mentions": 1106,
-        "gt10": 67,
-        "gt10_pct": 6.06,
-        "gt15": 29,
-        "gt15_pct": 2.62,
-        "gt20": 13,
-        "gt20_pct": 1.18,
-        "trunc160": 20,
-        "trunc160_pct": 1.81,
-        "max_len": 33,
-        "per_type": {
-          "临床表现": {
-            "total": 236,
-            "gt10": 34,
-            "gt10_pct": 14.41,
-            "gt20": 6
-          },
-          "医疗程序": {
-            "total": 85,
-            "gt10": 9,
-            "gt10_pct": 10.59,
-            "gt20": 2
-          },
-          "疾病": {
-            "total": 255,
-            "gt10": 7,
-            "gt10_pct": 2.75,
-            "gt20": 0
-          },
-          "药物": {
-            "total": 67,
-            "gt10": 4,
-            "gt10_pct": 5.97,
-            "gt20": 0
-          },
-          "身体部位": {
-            "total": 367,
-            "gt10": 4,
-            "gt10_pct": 1.09,
-            "gt20": 1
-          },
-          "检验项目": {
-            "total": 27,
-            "gt10": 3,
-            "gt10_pct": 11.11,
-            "gt20": 2
-          },
-          "微生物": {
-            "total": 43,
-            "gt10": 3,
-            "gt10_pct": 6.98,
-            "gt20": 2
-          },
-          "医疗设备": {
-            "total": 19,
-            "gt10": 3,
-            "gt10_pct": 15.79,
-            "gt20": 0
-          },
-          "科室": {
-            "total": 7,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
-        }
-      }
-    }
+  "schema_version": "v3.13",
+  "osf_doi": "10.17605/OSF.IO/V6D2P",
+  "manuscript_tables": [
+    "Table II",
+    "Table IV"
+  ],
+  "calibrated_protocol": {
+    "lmax": 25,
+    "max_length": 256
   },
-  "tcm": {
-    "full": {
-      "train": {
-        "sentences": 5580,
-        "total_mentions": 37236,
-        "gt10": 67,
-        "gt10_pct": 0.18,
-        "gt15": 9,
-        "gt15_pct": 0.02,
-        "gt20": 2,
-        "gt20_pct": 0.01,
-        "trunc160": 715,
-        "trunc160_pct": 1.92,
-        "max_len": 33,
-        "per_type": {
-          "症状": {
-            "total": 18421,
-            "gt10": 65,
-            "gt10_pct": 0.35,
-            "gt20": 1
-          },
-          "病因": {
-            "total": 3723,
-            "gt10": 2,
-            "gt10_pct": 0.05,
-            "gt20": 1
-          },
-          "方剂": {
-            "total": 3052,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "中药": {
-            "total": 10268,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "功效": {
-            "total": 1771,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "SYM[@": {
-            "total": 1,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
-        }
-      },
-      "dev": {
-        "sentences": 619,
-        "total_mentions": 4026,
-        "gt10": 5,
-        "gt10_pct": 0.12,
-        "gt15": 1,
-        "gt15_pct": 0.02,
-        "gt20": 0,
-        "gt20_pct": 0.0,
-        "trunc160": 74,
-        "trunc160_pct": 1.84,
-        "max_len": 16,
-        "per_type": {
-          "症状": {
-            "total": 2077,
-            "gt10": 5,
-            "gt10_pct": 0.24,
-            "gt20": 0
-          },
-          "病因": {
-            "total": 413,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "方剂": {
-            "total": 359,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "中药": {
-            "total": 1002,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "功效": {
-            "total": 175,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
-        }
-      },
-      "test": {
-        "sentences": 1517,
-        "total_mentions": 9298,
-        "gt10": 26,
-        "gt10_pct": 0.28,
-        "gt15": 9,
-        "gt15_pct": 0.1,
-        "gt20": 3,
-        "gt20_pct": 0.03,
-        "trunc160": 98,
-        "trunc160_pct": 1.05,
-        "max_len": 37,
-        "per_type": {
-          "症状": {
-            "total": 4784,
-            "gt10": 23,
-            "gt10_pct": 0.48,
-            "gt20": 3
-          },
-          "病因": {
-            "total": 974,
-            "gt10": 2,
-            "gt10_pct": 0.21,
-            "gt20": 0
-          },
-          "方剂": {
-            "total": 811,
-            "gt10": 1,
-            "gt10_pct": 0.12,
-            "gt20": 0
-          },
-          "中药": {
-            "total": 2347,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "功效": {
-            "total": 381,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "人物": {
-            "total": 1,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
-        }
-      }
-    },
-    "capped": {
-      "train": {
-        "sentences": 600,
-        "total_mentions": 4175,
-        "gt10": 5,
-        "gt10_pct": 0.12,
-        "gt15": 0,
-        "gt15_pct": 0.0,
-        "gt20": 0,
-        "gt20_pct": 0.0,
-        "trunc160": 49,
-        "trunc160_pct": 1.17,
-        "max_len": 14,
-        "per_type": {
-          "症状": {
-            "total": 2070,
-            "gt10": 5,
-            "gt10_pct": 0.24,
-            "gt20": 0
-          },
-          "病因": {
-            "total": 443,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "方剂": {
-            "total": 331,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "功效": {
-            "total": 201,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "中药": {
-            "total": 1130,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
-        }
-      },
-      "dev": {
-        "sentences": 100,
-        "total_mentions": 670,
-        "gt10": 0,
-        "gt10_pct": 0.0,
-        "gt15": 0,
-        "gt15_pct": 0.0,
-        "gt20": 0,
-        "gt20_pct": 0.0,
-        "trunc160": 7,
-        "trunc160_pct": 1.04,
-        "max_len": 8,
-        "per_type": {
-          "症状": {
-            "total": 395,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "病因": {
-            "total": 68,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "方剂": {
-            "total": 38,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "中药": {
-            "total": 148,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "功效": {
-            "total": 21,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
-        }
-      },
-      "test": {
-        "sentences": 300,
-        "total_mentions": 1880,
-        "gt10": 6,
-        "gt10_pct": 0.32,
-        "gt15": 0,
-        "gt15_pct": 0.0,
-        "gt20": 0,
-        "gt20_pct": 0.0,
-        "trunc160": 9,
-        "trunc160_pct": 0.48,
-        "max_len": 13,
-        "per_type": {
-          "症状": {
-            "total": 925,
-            "gt10": 5,
-            "gt10_pct": 0.54,
-            "gt20": 0
-          },
-          "病因": {
-            "total": 197,
-            "gt10": 1,
-            "gt10_pct": 0.51,
-            "gt20": 0
-          },
-          "方剂": {
-            "total": 158,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "中药": {
-            "total": 507,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "功效": {
-            "total": 92,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "人物": {
-            "total": 1,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
-        }
-      }
-    }
+  "legacy_protocol": {
+    "lmax": 10,
+    "max_length": 160
   },
-  "law": {
-    "full": {
-      "train": {
-        "sentences": 4198,
-        "total_mentions": 21149,
-        "gt10": 4918,
-        "gt10_pct": 23.25,
-        "gt15": 1831,
-        "gt15_pct": 8.66,
-        "gt20": 678,
-        "gt20_pct": 3.21,
-        "trunc160": 328,
-        "trunc160_pct": 1.55,
-        "max_len": 65,
-        "per_type": {
-          "地点": {
-            "total": 2827,
-            "gt10": 1858,
-            "gt10_pct": 65.72,
-            "gt20": 478
-          },
-          "时间": {
-            "total": 2202,
-            "gt10": 1680,
-            "gt10_pct": 76.29,
-            "gt20": 28
-          },
-          "被盗物品": {
-            "total": 4597,
-            "gt10": 1048,
-            "gt10_pct": 22.8,
-            "gt20": 161
-          },
-          "组织机构": {
-            "total": 658,
-            "gt10": 146,
-            "gt10_pct": 22.19,
-            "gt20": 6
-          },
-          "被盗货币": {
-            "total": 748,
-            "gt10": 68,
-            "gt10_pct": 9.09,
-            "gt20": 1
-          },
-          "作案工具": {
-            "total": 598,
-            "gt10": 65,
-            "gt10_pct": 10.87,
-            "gt20": 4
-          },
-          "物品价值": {
-            "total": 1683,
-            "gt10": 42,
-            "gt10_pct": 2.5,
-            "gt20": 0
-          },
-          "盗窃获利": {
-            "total": 369,
-            "gt10": 5,
-            "gt10_pct": 1.36,
-            "gt20": 0
-          },
-          "犯罪嫌疑人": {
-            "total": 5059,
-            "gt10": 3,
-            "gt10_pct": 0.06,
-            "gt20": 0
-          },
-          "受害人": {
-            "total": 2408,
-            "gt10": 3,
-            "gt10_pct": 0.12,
-            "gt20": 0
-          }
+  "notes": {
+    "flat_bio_ceiling": "outer_span_wins_kept sorts spans longest-first (tie-break by start index) matching standard outer-span-wins BIO flattening (10,828/13,100 = 82.66% on clean medical test); optimal_non_overlapping_kept solves exact unweighted interval scheduling (11,356/13,100 = 86.69%).",
+    "tokenizer_reachability": "Observed MacBERT tokenizer candidate span reachability extracted verbatim from archived results_1392_runs/ per-run JSONs. For BERT-CRF, Reachable reflects tokenizer start/end offset availability (99.65%), not flat-BIO sequence representability (bounded above by 86.69%)."
+  },
+  "domains": {
+    "law": {
+      "corpus": "CAIL2021 (xxcq)",
+      "tokenizer_reachability": {
+        "calibrated_lmax25_maxlen256_test_full": {
+          "gold": 2691,
+          "candidate_reachable": 2665,
+          "unreachable": 26,
+          "reachable_pct": 99.03
+        },
+        "calibrated_lmax25_maxlen256_dev_lowres100": {
+          "gold": 599,
+          "candidate_reachable": 594,
+          "unreachable": 5,
+          "reachable_pct": 99.17
+        },
+        "calibrated_lmax25_maxlen256_dev_full": {
+          "gold": 2821,
+          "candidate_reachable": 2786,
+          "unreachable": 35,
+          "reachable_pct": 98.76
         }
       },
-      "dev": {
-        "sentences": 525,
-        "total_mentions": 2821,
-        "gt10": 677,
-        "gt10_pct": 24.0,
-        "gt15": 264,
-        "gt15_pct": 9.36,
-        "gt20": 94,
-        "gt20_pct": 3.33,
-        "trunc160": 57,
-        "trunc160_pct": 2.02,
-        "max_len": 40,
-        "per_type": {
-          "地点": {
-            "total": 349,
-            "gt10": 251,
-            "gt10_pct": 71.92,
-            "gt20": 65
+      "splits": {
+        "train": {
+          "sentences": 4198,
+          "empty_sentences": 146,
+          "gold_mentions": 21149,
+          "max_len": 65,
+          "gt10": 4918,
+          "gt10_pct": 23.25,
+          "gt15": 1831,
+          "gt15_pct": 8.66,
+          "gt20": 678,
+          "gt20_pct": 3.21,
+          "gt25": 216,
+          "gt25_pct": 1.02,
+          "end_gt_158": 328,
+          "end_gt_158_pct": 1.55,
+          "end_gt_254": 36,
+          "end_gt_254_pct": 0.17,
+          "flat_bio_ceiling": {
+            "outer_span_wins_kept": 20279,
+            "outer_span_wins_pct": 95.89,
+            "optimal_non_overlapping_kept": 20317,
+            "optimal_non_overlapping_pct": 96.07,
+            "overlapping_sentences": 715
           },
-          "时间": {
-            "total": 293,
-            "gt10": 237,
-            "gt10_pct": 80.89,
-            "gt20": 3
+          "per_type": {
+            "地点": {
+              "total": 2827,
+              "gt10": 1858,
+              "gt10_pct": 65.72,
+              "gt15": 1136,
+              "gt20": 478,
+              "gt25": 132,
+              "gt25_pct": 4.67
+            },
+            "时间": {
+              "total": 2202,
+              "gt10": 1680,
+              "gt10_pct": 76.29,
+              "gt15": 249,
+              "gt20": 28,
+              "gt25": 3,
+              "gt25_pct": 0.14
+            },
+            "被盗物品": {
+              "total": 4597,
+              "gt10": 1048,
+              "gt10_pct": 22.8,
+              "gt15": 391,
+              "gt20": 161,
+              "gt25": 78,
+              "gt25_pct": 1.7
+            },
+            "组织机构": {
+              "total": 658,
+              "gt10": 146,
+              "gt10_pct": 22.19,
+              "gt15": 25,
+              "gt20": 6,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "被盗货币": {
+              "total": 748,
+              "gt10": 68,
+              "gt10_pct": 9.09,
+              "gt15": 3,
+              "gt20": 1,
+              "gt25": 1,
+              "gt25_pct": 0.13
+            },
+            "作案工具": {
+              "total": 598,
+              "gt10": 65,
+              "gt10_pct": 10.87,
+              "gt15": 20,
+              "gt20": 4,
+              "gt25": 2,
+              "gt25_pct": 0.33
+            },
+            "物品价值": {
+              "total": 1683,
+              "gt10": 42,
+              "gt10_pct": 2.5,
+              "gt15": 2,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "盗窃获利": {
+              "total": 369,
+              "gt10": 5,
+              "gt10_pct": 1.36,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "犯罪嫌疑人": {
+              "total": 5059,
+              "gt10": 3,
+              "gt10_pct": 0.06,
+              "gt15": 3,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "受害人": {
+              "total": 2408,
+              "gt10": 3,
+              "gt10_pct": 0.12,
+              "gt15": 2,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            }
           },
-          "被盗物品": {
-            "total": 601,
-            "gt10": 145,
-            "gt10_pct": 24.13,
-            "gt20": 24
+          "split_sha256": "9aa4eba5514f4aa4ede21070cc900f0ac991d02b23497f4904a1fb682b9815b2"
+        },
+        "dev": {
+          "sentences": 525,
+          "empty_sentences": 20,
+          "gold_mentions": 2821,
+          "max_len": 40,
+          "gt10": 677,
+          "gt10_pct": 24.0,
+          "gt15": 264,
+          "gt15_pct": 9.36,
+          "gt20": 94,
+          "gt20_pct": 3.33,
+          "gt25": 40,
+          "gt25_pct": 1.42,
+          "end_gt_158": 57,
+          "end_gt_158_pct": 2.02,
+          "end_gt_254": 4,
+          "end_gt_254_pct": 0.14,
+          "flat_bio_ceiling": {
+            "outer_span_wins_kept": 2705,
+            "outer_span_wins_pct": 95.89,
+            "optimal_non_overlapping_kept": 2709,
+            "optimal_non_overlapping_pct": 96.03,
+            "overlapping_sentences": 95
           },
-          "组织机构": {
-            "total": 70,
-            "gt10": 16,
-            "gt10_pct": 22.86,
-            "gt20": 0
+          "per_type": {
+            "地点": {
+              "total": 349,
+              "gt10": 251,
+              "gt10_pct": 71.92,
+              "gt15": 164,
+              "gt20": 65,
+              "gt25": 30,
+              "gt25_pct": 8.6
+            },
+            "时间": {
+              "total": 293,
+              "gt10": 237,
+              "gt10_pct": 80.89,
+              "gt15": 33,
+              "gt20": 3,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "被盗物品": {
+              "total": 601,
+              "gt10": 145,
+              "gt10_pct": 24.13,
+              "gt15": 56,
+              "gt20": 24,
+              "gt25": 10,
+              "gt25_pct": 1.66
+            },
+            "组织机构": {
+              "total": 70,
+              "gt10": 16,
+              "gt10_pct": 22.86,
+              "gt15": 2,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "作案工具": {
+              "total": 84,
+              "gt10": 13,
+              "gt10_pct": 15.48,
+              "gt15": 9,
+              "gt20": 2,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "被盗货币": {
+              "total": 85,
+              "gt10": 9,
+              "gt10_pct": 10.59,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "物品价值": {
+              "total": 201,
+              "gt10": 5,
+              "gt10_pct": 2.49,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "盗窃获利": {
+              "total": 57,
+              "gt10": 1,
+              "gt10_pct": 1.75,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "犯罪嫌疑人": {
+              "total": 724,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "受害人": {
+              "total": 357,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            }
           },
-          "作案工具": {
-            "total": 84,
-            "gt10": 13,
-            "gt10_pct": 15.48,
-            "gt20": 2
+          "split_sha256": "a71883e42f7e82c0ae82840c95d15a633367222cfcb3574b28106ecc55614ff9"
+        },
+        "test": {
+          "sentences": 524,
+          "empty_sentences": 20,
+          "gold_mentions": 2691,
+          "max_len": 68,
+          "gt10": 581,
+          "gt10_pct": 21.59,
+          "gt15": 211,
+          "gt15_pct": 7.84,
+          "gt20": 71,
+          "gt20_pct": 2.64,
+          "gt25": 22,
+          "gt25_pct": 0.82,
+          "end_gt_158": 42,
+          "end_gt_158_pct": 1.56,
+          "end_gt_254": 5,
+          "end_gt_254_pct": 0.19,
+          "flat_bio_ceiling": {
+            "outer_span_wins_kept": 2585,
+            "outer_span_wins_pct": 96.06,
+            "optimal_non_overlapping_kept": 2589,
+            "optimal_non_overlapping_pct": 96.21,
+            "overlapping_sentences": 87
           },
-          "被盗货币": {
-            "total": 85,
-            "gt10": 9,
-            "gt10_pct": 10.59,
-            "gt20": 0
+          "per_type": {
+            "地点": {
+              "total": 341,
+              "gt10": 214,
+              "gt10_pct": 62.76,
+              "gt15": 139,
+              "gt20": 50,
+              "gt25": 15,
+              "gt25_pct": 4.4
+            },
+            "时间": {
+              "total": 270,
+              "gt10": 209,
+              "gt10_pct": 77.41,
+              "gt15": 27,
+              "gt20": 2,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "被盗物品": {
+              "total": 583,
+              "gt10": 122,
+              "gt10_pct": 20.93,
+              "gt15": 37,
+              "gt20": 16,
+              "gt25": 6,
+              "gt25_pct": 1.03
+            },
+            "组织机构": {
+              "total": 78,
+              "gt10": 19,
+              "gt10_pct": 24.36,
+              "gt15": 5,
+              "gt20": 1,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "被盗货币": {
+              "total": 82,
+              "gt10": 7,
+              "gt10_pct": 8.54,
+              "gt15": 1,
+              "gt20": 1,
+              "gt25": 1,
+              "gt25_pct": 1.22
+            },
+            "作案工具": {
+              "total": 53,
+              "gt10": 4,
+              "gt10_pct": 7.55,
+              "gt15": 2,
+              "gt20": 1,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "物品价值": {
+              "total": 206,
+              "gt10": 3,
+              "gt10_pct": 1.46,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "盗窃获利": {
+              "total": 55,
+              "gt10": 3,
+              "gt10_pct": 5.45,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "犯罪嫌疑人": {
+              "total": 680,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "受害人": {
+              "total": 343,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            }
           },
-          "物品价值": {
-            "total": 201,
-            "gt10": 5,
-            "gt10_pct": 2.49,
-            "gt20": 0
-          },
-          "盗窃获利": {
-            "total": 57,
-            "gt10": 1,
-            "gt10_pct": 1.75,
-            "gt20": 0
-          },
-          "犯罪嫌疑人": {
-            "total": 724,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "受害人": {
-            "total": 357,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
-        }
-      },
-      "test": {
-        "sentences": 524,
-        "total_mentions": 2691,
-        "gt10": 581,
-        "gt10_pct": 21.59,
-        "gt15": 211,
-        "gt15_pct": 7.84,
-        "gt20": 71,
-        "gt20_pct": 2.64,
-        "trunc160": 42,
-        "trunc160_pct": 1.56,
-        "max_len": 68,
-        "per_type": {
-          "地点": {
-            "total": 341,
-            "gt10": 214,
-            "gt10_pct": 62.76,
-            "gt20": 50
-          },
-          "时间": {
-            "total": 270,
-            "gt10": 209,
-            "gt10_pct": 77.41,
-            "gt20": 2
-          },
-          "被盗物品": {
-            "total": 583,
-            "gt10": 122,
-            "gt10_pct": 20.93,
-            "gt20": 16
-          },
-          "组织机构": {
-            "total": 78,
-            "gt10": 19,
-            "gt10_pct": 24.36,
-            "gt20": 1
-          },
-          "被盗货币": {
-            "total": 82,
-            "gt10": 7,
-            "gt10_pct": 8.54,
-            "gt20": 1
-          },
-          "作案工具": {
-            "total": 53,
-            "gt10": 4,
-            "gt10_pct": 7.55,
-            "gt20": 1
-          },
-          "盗窃获利": {
-            "total": 55,
-            "gt10": 3,
-            "gt10_pct": 5.45,
-            "gt20": 0
-          },
-          "物品价值": {
-            "total": 206,
-            "gt10": 3,
-            "gt10_pct": 1.46,
-            "gt20": 0
-          },
-          "犯罪嫌疑人": {
-            "total": 680,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "受害人": {
-            "total": 343,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
+          "split_sha256": "6434af6e06a721283c356aa9177531779d8ade8b821d51d1379bf9dbf2b2deb5"
         }
       }
     },
-    "capped": {
-      "train": {
-        "sentences": 600,
-        "total_mentions": 2993,
-        "gt10": 707,
-        "gt10_pct": 23.62,
-        "gt15": 251,
-        "gt15_pct": 8.39,
-        "gt20": 80,
-        "gt20_pct": 2.67,
-        "trunc160": 39,
-        "trunc160_pct": 1.3,
-        "max_len": 43,
-        "per_type": {
-          "地点": {
-            "total": 387,
-            "gt10": 255,
-            "gt10_pct": 65.89,
-            "gt20": 48
-          },
-          "时间": {
-            "total": 307,
-            "gt10": 250,
-            "gt10_pct": 81.43,
-            "gt20": 5
-          },
-          "被盗物品": {
-            "total": 654,
-            "gt10": 160,
-            "gt10_pct": 24.46,
-            "gt20": 27
-          },
-          "组织机构": {
-            "total": 94,
-            "gt10": 19,
-            "gt10_pct": 20.21,
-            "gt20": 0
-          },
-          "物品价值": {
-            "total": 236,
-            "gt10": 8,
-            "gt10_pct": 3.39,
-            "gt20": 0
-          },
-          "作案工具": {
-            "total": 83,
-            "gt10": 7,
-            "gt10_pct": 8.43,
-            "gt20": 0
-          },
-          "被盗货币": {
-            "total": 101,
-            "gt10": 5,
-            "gt10_pct": 4.95,
-            "gt20": 0
-          },
-          "犯罪嫌疑人": {
-            "total": 715,
-            "gt10": 2,
-            "gt10_pct": 0.28,
-            "gt20": 0
-          },
-          "受害人": {
-            "total": 358,
-            "gt10": 1,
-            "gt10_pct": 0.28,
-            "gt20": 0
-          },
-          "盗窃获利": {
-            "total": 58,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
+    "medical": {
+      "corpus": "CMeEE-V2 (clean gold-only 15,000/2,500/2,500)",
+      "tokenizer_reachability": {
+        "calibrated_lmax25_maxlen256_test_full": {
+          "gold": 13100,
+          "candidate_reachable": 12982,
+          "unreachable": 118,
+          "reachable_pct": 99.1
+        },
+        "calibrated_lmax25_maxlen256_dev_lowres100": {
+          "gold": 507,
+          "candidate_reachable": 505,
+          "unreachable": 2,
+          "reachable_pct": 99.61
+        },
+        "calibrated_lmax25_maxlen256_dev_full": {
+          "gold": 12981,
+          "candidate_reachable": 12887,
+          "unreachable": 94,
+          "reachable_pct": 99.28
+        },
+        "legacy_lmax10_maxlen160_clean_test_full": {
+          "gold": 13100,
+          "candidate_reachable": 11844,
+          "unreachable": 1256,
+          "reachable_pct": 90.41
+        },
+        "legacy_lmax10_maxlen160_clean_dev_full": {
+          "gold": 12981,
+          "candidate_reachable": 11836,
+          "unreachable": 1145,
+          "reachable_pct": 91.18
+        },
+        "legacy_lmax10_maxlen160_contaminated_v16_test": {
+          "gold": 8322,
+          "candidate_reachable": 7765,
+          "unreachable": 557,
+          "reachable_pct": 93.31
+        },
+        "bert_crf_offset_availability_test_full": {
+          "gold": 13100,
+          "candidate_reachable": 13054,
+          "unreachable": 46,
+          "reachable_pct": 99.65
+        },
+        "bert_crf_offset_availability_dev_full": {
+          "gold": 12981,
+          "candidate_reachable": 12962,
+          "unreachable": 19,
+          "reachable_pct": 99.85
         }
       },
-      "dev": {
-        "sentences": 100,
-        "total_mentions": 599,
-        "gt10": 149,
-        "gt10_pct": 24.87,
-        "gt15": 60,
-        "gt15_pct": 10.02,
-        "gt20": 19,
-        "gt20_pct": 3.17,
-        "trunc160": 23,
-        "trunc160_pct": 3.84,
-        "max_len": 32,
-        "per_type": {
-          "地点": {
-            "total": 70,
-            "gt10": 54,
-            "gt10_pct": 77.14,
-            "gt20": 14
+      "splits": {
+        "train": {
+          "sentences": 15000,
+          "empty_sentences": 68,
+          "gold_mentions": 82649,
+          "max_len": 139,
+          "gt10": 6447,
+          "gt10_pct": 7.8,
+          "gt15": 2689,
+          "gt15_pct": 3.25,
+          "gt20": 1208,
+          "gt20_pct": 1.46,
+          "gt25": 585,
+          "gt25_pct": 0.71,
+          "end_gt_158": 1298,
+          "end_gt_158_pct": 1.57,
+          "end_gt_254": 445,
+          "end_gt_254_pct": 0.54,
+          "flat_bio_ceiling": {
+            "outer_span_wins_kept": 67489,
+            "outer_span_wins_pct": 81.66,
+            "optimal_non_overlapping_kept": 71205,
+            "optimal_non_overlapping_pct": 86.15,
+            "overlapping_sentences": 5659
           },
-          "时间": {
-            "total": 61,
-            "gt10": 48,
-            "gt10_pct": 78.69,
-            "gt20": 0
+          "per_type": {
+            "临床表现": {
+              "total": 17118,
+              "gt10": 3380,
+              "gt10_pct": 19.75,
+              "gt15": 1502,
+              "gt20": 688,
+              "gt25": 346,
+              "gt25_pct": 2.02
+            },
+            "疾病": {
+              "total": 19371,
+              "gt10": 1055,
+              "gt10_pct": 5.45,
+              "gt15": 408,
+              "gt20": 204,
+              "gt25": 105,
+              "gt25_pct": 0.54
+            },
+            "医疗程序": {
+              "total": 9688,
+              "gt10": 882,
+              "gt10_pct": 9.1,
+              "gt15": 361,
+              "gt20": 166,
+              "gt25": 85,
+              "gt25_pct": 0.88
+            },
+            "身体部位": {
+              "total": 24106,
+              "gt10": 513,
+              "gt10_pct": 2.13,
+              "gt15": 158,
+              "gt20": 61,
+              "gt25": 23,
+              "gt25_pct": 0.1
+            },
+            "检验项目": {
+              "total": 4410,
+              "gt10": 303,
+              "gt10_pct": 6.87,
+              "gt15": 133,
+              "gt20": 44,
+              "gt25": 15,
+              "gt25_pct": 0.34
+            },
+            "药物": {
+              "total": 4379,
+              "gt10": 173,
+              "gt10_pct": 3.95,
+              "gt15": 64,
+              "gt20": 17,
+              "gt25": 6,
+              "gt25_pct": 0.14
+            },
+            "微生物": {
+              "total": 2343,
+              "gt10": 79,
+              "gt10_pct": 3.37,
+              "gt15": 38,
+              "gt20": 15,
+              "gt25": 2,
+              "gt25_pct": 0.09
+            },
+            "医疗设备": {
+              "total": 889,
+              "gt10": 62,
+              "gt10_pct": 6.97,
+              "gt15": 25,
+              "gt20": 13,
+              "gt25": 3,
+              "gt25_pct": 0.34
+            },
+            "科室": {
+              "total": 345,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            }
           },
-          "被盗物品": {
-            "total": 126,
-            "gt10": 32,
-            "gt10_pct": 25.4,
-            "gt20": 5
+          "split_sha256": "8040cc4d6dca55607ad7965fef819228183debbb14dcbbba7b7810b71c4693de"
+        },
+        "dev": {
+          "sentences": 2500,
+          "empty_sentences": 7,
+          "gold_mentions": 12981,
+          "max_len": 87,
+          "gt10": 1159,
+          "gt10_pct": 8.93,
+          "gt15": 509,
+          "gt15_pct": 3.92,
+          "gt20": 248,
+          "gt20_pct": 1.91,
+          "gt25": 117,
+          "gt25_pct": 0.9,
+          "end_gt_158": 186,
+          "end_gt_158_pct": 1.43,
+          "end_gt_254": 22,
+          "end_gt_254_pct": 0.17,
+          "flat_bio_ceiling": {
+            "outer_span_wins_kept": 10727,
+            "outer_span_wins_pct": 82.64,
+            "optimal_non_overlapping_kept": 11264,
+            "optimal_non_overlapping_pct": 86.77,
+            "overlapping_sentences": 863
           },
-          "被盗货币": {
-            "total": 25,
-            "gt10": 5,
-            "gt10_pct": 20.0,
-            "gt20": 0
+          "per_type": {
+            "临床表现": {
+              "total": 2659,
+              "gt10": 578,
+              "gt10_pct": 21.74,
+              "gt15": 266,
+              "gt20": 130,
+              "gt25": 65,
+              "gt25_pct": 2.44
+            },
+            "疾病": {
+              "total": 3098,
+              "gt10": 190,
+              "gt10_pct": 6.13,
+              "gt15": 75,
+              "gt20": 41,
+              "gt25": 22,
+              "gt25_pct": 0.71
+            },
+            "医疗程序": {
+              "total": 1570,
+              "gt10": 181,
+              "gt10_pct": 11.53,
+              "gt15": 83,
+              "gt20": 47,
+              "gt25": 17,
+              "gt25_pct": 1.08
+            },
+            "身体部位": {
+              "total": 3711,
+              "gt10": 115,
+              "gt10_pct": 3.1,
+              "gt15": 36,
+              "gt20": 15,
+              "gt25": 10,
+              "gt25_pct": 0.27
+            },
+            "药物": {
+              "total": 856,
+              "gt10": 48,
+              "gt10_pct": 5.61,
+              "gt15": 26,
+              "gt20": 8,
+              "gt25": 1,
+              "gt25_pct": 0.12
+            },
+            "检验项目": {
+              "total": 665,
+              "gt10": 38,
+              "gt10_pct": 5.71,
+              "gt15": 20,
+              "gt20": 7,
+              "gt25": 2,
+              "gt25_pct": 0.3
+            },
+            "微生物": {
+              "total": 318,
+              "gt10": 7,
+              "gt10_pct": 2.2,
+              "gt15": 2,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "医疗设备": {
+              "total": 72,
+              "gt10": 2,
+              "gt10_pct": 2.78,
+              "gt15": 1,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "科室": {
+              "total": 32,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            }
           },
-          "组织机构": {
-            "total": 16,
-            "gt10": 4,
-            "gt10_pct": 25.0,
-            "gt20": 0
+          "split_sha256": "4ccdbbaf2ea33ff763b250d2f4dd1cdca322659b725f4611cb95ba4cd7ef7262"
+        },
+        "test": {
+          "sentences": 2500,
+          "empty_sentences": 11,
+          "gold_mentions": 13100,
+          "max_len": 118,
+          "gt10": 1252,
+          "gt10_pct": 9.56,
+          "gt15": 482,
+          "gt15_pct": 3.68,
+          "gt20": 198,
+          "gt20_pct": 1.51,
+          "gt25": 103,
+          "gt25_pct": 0.79,
+          "end_gt_158": 230,
+          "end_gt_158_pct": 1.76,
+          "end_gt_254": 56,
+          "end_gt_254_pct": 0.43,
+          "flat_bio_ceiling": {
+            "outer_span_wins_kept": 10828,
+            "outer_span_wins_pct": 82.66,
+            "optimal_non_overlapping_kept": 11356,
+            "optimal_non_overlapping_pct": 86.69,
+            "overlapping_sentences": 859
           },
-          "作案工具": {
-            "total": 14,
-            "gt10": 3,
-            "gt10_pct": 21.43,
-            "gt20": 0
+          "per_type": {
+            "临床表现": {
+              "total": 2638,
+              "gt10": 575,
+              "gt10_pct": 21.8,
+              "gt15": 235,
+              "gt20": 95,
+              "gt25": 50,
+              "gt25_pct": 1.9
+            },
+            "疾病": {
+              "total": 3230,
+              "gt10": 225,
+              "gt10_pct": 6.97,
+              "gt15": 73,
+              "gt20": 37,
+              "gt25": 20,
+              "gt25_pct": 0.62
+            },
+            "医疗程序": {
+              "total": 1749,
+              "gt10": 203,
+              "gt10_pct": 11.61,
+              "gt15": 92,
+              "gt20": 41,
+              "gt25": 23,
+              "gt25_pct": 1.32
+            },
+            "身体部位": {
+              "total": 3650,
+              "gt10": 121,
+              "gt10_pct": 3.32,
+              "gt15": 39,
+              "gt20": 15,
+              "gt25": 8,
+              "gt25_pct": 0.22
+            },
+            "检验项目": {
+              "total": 674,
+              "gt10": 59,
+              "gt10_pct": 8.75,
+              "gt15": 13,
+              "gt20": 2,
+              "gt25": 2,
+              "gt25_pct": 0.3
+            },
+            "药物": {
+              "total": 710,
+              "gt10": 38,
+              "gt10_pct": 5.35,
+              "gt15": 23,
+              "gt20": 5,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "微生物": {
+              "total": 303,
+              "gt10": 25,
+              "gt10_pct": 8.25,
+              "gt15": 6,
+              "gt20": 3,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "医疗设备": {
+              "total": 92,
+              "gt10": 6,
+              "gt10_pct": 6.52,
+              "gt15": 1,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "科室": {
+              "total": 54,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            }
           },
-          "物品价值": {
-            "total": 40,
-            "gt10": 2,
-            "gt10_pct": 5.0,
-            "gt20": 0
-          },
-          "盗窃获利": {
-            "total": 7,
-            "gt10": 1,
-            "gt10_pct": 14.29,
-            "gt20": 0
-          },
-          "犯罪嫌疑人": {
-            "total": 174,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "受害人": {
-            "total": 66,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
+          "split_sha256": "ea1349129dc09f2059c4ce2194c389c75a39543a28ca3927d0472c4aea0c78a1"
+        }
+      }
+    },
+    "tcm": {
+      "corpus": "MC-TCMNER",
+      "tokenizer_reachability": {
+        "calibrated_lmax25_maxlen256_test_full": {
+          "gold": 9298,
+          "candidate_reachable": 9263,
+          "unreachable": 35,
+          "reachable_pct": 99.62
+        },
+        "calibrated_lmax25_maxlen256_dev_lowres100": {
+          "gold": 670,
+          "candidate_reachable": 664,
+          "unreachable": 6,
+          "reachable_pct": 99.1
         }
       },
-      "test": {
-        "sentences": 300,
-        "total_mentions": 1482,
-        "gt10": 313,
-        "gt10_pct": 21.12,
-        "gt15": 104,
-        "gt15_pct": 7.02,
-        "gt20": 43,
-        "gt20_pct": 2.9,
-        "trunc160": 21,
-        "trunc160_pct": 1.42,
-        "max_len": 34,
-        "per_type": {
-          "时间": {
-            "total": 149,
-            "gt10": 115,
-            "gt10_pct": 77.18,
-            "gt20": 1
+      "splits": {
+        "train": {
+          "sentences": 5579,
+          "empty_sentences": 663,
+          "gold_mentions": 37223,
+          "max_len": 33,
+          "gt10": 67,
+          "gt10_pct": 0.18,
+          "gt15": 9,
+          "gt15_pct": 0.02,
+          "gt20": 2,
+          "gt20_pct": 0.01,
+          "gt25": 1,
+          "gt25_pct": 0.0,
+          "end_gt_158": 715,
+          "end_gt_158_pct": 1.92,
+          "end_gt_254": 235,
+          "end_gt_254_pct": 0.63,
+          "flat_bio_ceiling": {
+            "outer_span_wins_kept": 37223,
+            "outer_span_wins_pct": 100.0,
+            "optimal_non_overlapping_kept": 37223,
+            "optimal_non_overlapping_pct": 100.0,
+            "overlapping_sentences": 0
           },
-          "地点": {
-            "total": 178,
-            "gt10": 112,
-            "gt10_pct": 62.92,
-            "gt20": 32
+          "per_type": {
+            "症状": {
+              "total": 18410,
+              "gt10": 65,
+              "gt10_pct": 0.35,
+              "gt15": 8,
+              "gt20": 1,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "病因": {
+              "total": 3722,
+              "gt10": 2,
+              "gt10_pct": 0.05,
+              "gt15": 1,
+              "gt20": 1,
+              "gt25": 1,
+              "gt25_pct": 0.03
+            },
+            "中药": {
+              "total": 10268,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "方剂": {
+              "total": 3052,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "功效": {
+              "total": 1771,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            }
           },
-          "被盗物品": {
-            "total": 288,
-            "gt10": 64,
-            "gt10_pct": 22.22,
-            "gt20": 10
+          "split_sha256": "f90fdd10c7e27ae0dbf3465c2700c0eaa0c7ca60f625d0dace0bea3f1c2d0341"
+        },
+        "dev": {
+          "sentences": 619,
+          "empty_sentences": 70,
+          "gold_mentions": 4026,
+          "max_len": 16,
+          "gt10": 5,
+          "gt10_pct": 0.12,
+          "gt15": 1,
+          "gt15_pct": 0.02,
+          "gt20": 0,
+          "gt20_pct": 0.0,
+          "gt25": 0,
+          "gt25_pct": 0.0,
+          "end_gt_158": 74,
+          "end_gt_158_pct": 1.84,
+          "end_gt_254": 12,
+          "end_gt_254_pct": 0.3,
+          "flat_bio_ceiling": {
+            "outer_span_wins_kept": 4026,
+            "outer_span_wins_pct": 100.0,
+            "optimal_non_overlapping_kept": 4026,
+            "optimal_non_overlapping_pct": 100.0,
+            "overlapping_sentences": 0
           },
-          "组织机构": {
-            "total": 53,
-            "gt10": 13,
-            "gt10_pct": 24.53,
-            "gt20": 0
+          "per_type": {
+            "症状": {
+              "total": 2077,
+              "gt10": 5,
+              "gt10_pct": 0.24,
+              "gt15": 1,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "中药": {
+              "total": 1002,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "病因": {
+              "total": 413,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "方剂": {
+              "total": 359,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "功效": {
+              "total": 175,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            }
           },
-          "被盗货币": {
-            "total": 46,
-            "gt10": 4,
-            "gt10_pct": 8.7,
-            "gt20": 0
+          "split_sha256": "6e313db909681ce7f90dc473ae76712b2de5608144da89ad2d064f8a148b1231"
+        },
+        "test": {
+          "sentences": 1517,
+          "empty_sentences": 192,
+          "gold_mentions": 9298,
+          "max_len": 37,
+          "gt10": 26,
+          "gt10_pct": 0.28,
+          "gt15": 9,
+          "gt15_pct": 0.1,
+          "gt20": 3,
+          "gt20_pct": 0.03,
+          "gt25": 1,
+          "gt25_pct": 0.01,
+          "end_gt_158": 98,
+          "end_gt_158_pct": 1.05,
+          "end_gt_254": 34,
+          "end_gt_254_pct": 0.37,
+          "flat_bio_ceiling": {
+            "outer_span_wins_kept": 9298,
+            "outer_span_wins_pct": 100.0,
+            "optimal_non_overlapping_kept": 9298,
+            "optimal_non_overlapping_pct": 100.0,
+            "overlapping_sentences": 0
           },
-          "盗窃获利": {
-            "total": 45,
-            "gt10": 2,
-            "gt10_pct": 4.44,
-            "gt20": 0
+          "per_type": {
+            "症状": {
+              "total": 4784,
+              "gt10": 23,
+              "gt10_pct": 0.48,
+              "gt15": 8,
+              "gt20": 3,
+              "gt25": 1,
+              "gt25_pct": 0.02
+            },
+            "病因": {
+              "total": 974,
+              "gt10": 2,
+              "gt10_pct": 0.21,
+              "gt15": 1,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "方剂": {
+              "total": 811,
+              "gt10": 1,
+              "gt10_pct": 0.12,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "中药": {
+              "total": 2347,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "功效": {
+              "total": 381,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            },
+            "人物": {
+              "total": 1,
+              "gt10": 0,
+              "gt10_pct": 0.0,
+              "gt15": 0,
+              "gt20": 0,
+              "gt25": 0,
+              "gt25_pct": 0.0
+            }
           },
-          "物品价值": {
-            "total": 116,
-            "gt10": 2,
-            "gt10_pct": 1.72,
-            "gt20": 0
-          },
-          "作案工具": {
-            "total": 33,
-            "gt10": 1,
-            "gt10_pct": 3.03,
-            "gt20": 0
-          },
-          "犯罪嫌疑人": {
-            "total": 393,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          },
-          "受害人": {
-            "total": 181,
-            "gt10": 0,
-            "gt10_pct": 0.0,
-            "gt20": 0
-          }
+          "split_sha256": "be7b0cc81246215cc9aa1375753c6502a5dd97f0b346fdea8733445f5867de5b"
         }
       }
     }

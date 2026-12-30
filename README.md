@@ -18,7 +18,7 @@ OntoSpan is a span-based Chinese named entity recognition (NER) benchmark and di
 - **Clinical Medical NER (clean gold-only CMeEE-V2):** 8 instance-level drug-interaction ME edges (14 unique anchors under parent class *drug*; 0 type-level ME) + 2 attractive type edges.
 - **Traditional Chinese Medicine NER (TCMNER):** 63 instance-level pharmacopoeial ME edges (49 unique herb anchors under parent class *Chinese medicinal*; 49 expanded "eighteen incompatibilities" + 14 of 19 "nineteen antagonisms", enumerated in `Online_Appendix_A_63_TCM_Pairs.pdf`; 0 type-level ME) + 2 attractive type edges.
 
-The latest release (**`revision_v3.13/`**) archives the complete preregistered **1,392-run empirical boundary study**, all **15 frozen script, module, and documentation files** plus **9 split digests** matching the OSF registration (`10.17605/OSF.IO/V6D2P`), machine-readable ontology edge lists and clean `v3.13` audits, and the **data-figure script** (`revision_v3.13/figures/generate_data_figures.py`). Earlier revision artifacts (`resubmission_2026/`, `v16/`, `result/`) are preserved intact for historical provenance. Third-party benchmark texts are **not** redistributed.
+The latest release (**`revision_v3.13/`**) archives the complete preregistered **1,392-run empirical boundary study**, all **15 frozen script, module, and documentation files** plus **9 split digests** matching the OSF registration (`10.17605/OSF.IO/V6D2P`), and machine-readable ontology edge lists with clean `v3.13` audits. Earlier revision artifacts (`resubmission_2026/`, `v16/`, `result/`) are preserved intact for historical provenance. Third-party benchmark texts are **not** redistributed.
 
 ---
 
@@ -59,20 +59,18 @@ revision_v3.13/
 │   ├── runs_stage2_macbert/       # 732 per-run JSONs + exp2_analysis.json (`is_stub: false`)
 │   ├── runs_stage3_roberta/       # 180 per-run JSONs + exp2_analysis.json (`is_stub: false`)
 │   └── runs_stage4_posctrl/       # 408 per-run JSONs + exp3_prod_ontospan_summary.json (`is_stub: true`, 35 epochs)
-├── ontology_and_audits/           # CC-BY-4.0 ontology tables, Online Appendix A, and clean v3.13 audits
-│   ├── README.md                  # Table-to-JSON mapping (clean v3.13 audits vs. archived legacy_round1/)
-│   ├── ontology_edges.json        # Machine-readable signed ontology edges across Law, Medical, and TCM (80 edges)
-│   ├── ontology_edges.csv         # Flat CSV table of all 80 type-layer and instance-layer edges
-│   ├── Online_Appendix_A_63_TCM_Pairs.tex  # LaTeX source of all 63 TCM ME pairs + Section A4 provenance note
-│   ├── Online_Appendix_A_63_TCM_Pairs.pdf  # Compiled companion PDF of Online Appendix A
-│   ├── audit_v313.py              # Zero-GPU script regenerating all four clean v3.13 audit JSONs
-│   ├── me_coverage_audit.json     # Clean v3.13 ME coverage, unique anchors, both-endpoints pairs & co-occurrence (Table II)
-│   ├── span_length_audit.json     # Clean v3.13 widths (>10/>15/>20/>25), reachability & flat-BIO ceilings (Tables II & IV)
-│   ├── mde_tost_audit.json        # Calibrated n=24/12 paired contrasts, MDE80, TOST, Holm & SGCN 5-cell (Tables VI, S6b, S8, S9)
-│   ├── geometry_ci_audit.json     # Calibrated Law prototype Raw/GAT/Scorer cosines, span centroids & wrong-span FPs (Tables VII, S11, S11b)
-│   └── legacy_round1/             # Archived legacy Round-1 (n=10 / contaminated 18,400-sent medical split) audits + README
-└── figures/
-    └── generate_data_figures.py   # Data-figure script regenerating manuscript Figures 4, 5, and 6
+└── ontology_and_audits/           # CC-BY-4.0 ontology tables, Online Appendix A, and clean v3.13 audits
+    ├── README.md                  # Table-to-JSON mapping (clean v3.13 audits vs. archived legacy_round1/)
+    ├── ontology_edges.json        # Machine-readable signed ontology edges across Law, Medical, and TCM (80 edges)
+    ├── ontology_edges.csv         # Flat CSV table of all 80 type-layer and instance-layer edges
+    ├── Online_Appendix_A_63_TCM_Pairs.tex  # LaTeX source of all 63 TCM ME pairs + Section A4 provenance note
+    ├── Online_Appendix_A_63_TCM_Pairs.pdf  # Compiled companion PDF of Online Appendix A
+    ├── audit_v313.py              # Zero-GPU script regenerating all four clean v3.13 audit JSONs
+    ├── me_coverage_audit.json     # Clean v3.13 ME coverage, unique anchors, both-endpoints pairs & co-occurrence (Table II)
+    ├── span_length_audit.json     # Clean v3.13 widths (>10/>15/>20/>25), reachability & flat-BIO ceilings (Tables II & IV)
+    ├── mde_tost_audit.json        # Calibrated n=24/12 paired contrasts, MDE80, TOST, Holm & SGCN 5-cell (Tables VI, S6b, S8, S9)
+    ├── geometry_ci_audit.json     # Calibrated Law prototype Raw/GAT/Scorer cosines, span centroids & wrong-span FPs (Tables VII, S11, S11b)
+    └── legacy_round1/             # Archived legacy Round-1 (n=10 / contaminated 18,400-sent medical split) audits + README
 ```
 
 ---
@@ -98,17 +96,7 @@ cd revision_v3.13/preregistration_freeze
 shasum -a 256 -c SHA256SUMS_24_FILES.txt
 ```
 
-### 2. Regenerate Manuscript Data Figures (Figures 4–6)
-
-Zero GPU required; the data-figure script reads directly from `revision_v3.13/results_1392_runs/`:
-
-```bash
-python3 revision_v3.13/figures/generate_data_figures.py
-```
-
-Outputs `Fig4_calibration_ladder.{pdf,png}`, `Fig5_paired_forest_tost.{pdf,png}`, and `Fig6_mechanism_posctrl_geometry.{pdf,png}`. Use `ONTOSPAN_FIG_OUT_DIR=/path/to/out` to redirect outputs.
-
-### 3. Regenerate Clean `v3.13` Audit JSONs
+### 2. Regenerate Clean `v3.13` Audit JSONs
 
 Zero GPU required:
 
@@ -120,7 +108,7 @@ python3 revision_v3.13/ontology_and_audits/audit_v313.py --skip-corpora
 python3 revision_v3.13/ontology_and_audits/audit_v313.py --data-dir /path/to/clean_data
 ```
 
-### 4. Re-Run Full Preregistered GPU/CPU Experiments
+### 3. Re-Run Full Preregistered GPU/CPU Experiments
 
 Follow [`revision_v3.13/preregistration_freeze/04_GPU_Scripts_Ready/RUN_ON_GPU_README.md`](revision_v3.13/preregistration_freeze/04_GPU_Scripts_Ready/RUN_ON_GPU_README.md) from `revision_v3.13/preregistration_freeze/` after placing the prepared benchmark splits in `./data/`.
 
@@ -129,7 +117,7 @@ Follow [`revision_v3.13/preregistration_freeze/04_GPU_Scripts_Ready/RUN_ON_GPU_R
 ## Repository Layout (Current + Archived Provenance)
 
 ```text
-revision_v3.13/           # Current preregistered v3.13 release (1,392 runs, OSF freeze, ontology audits, figures)
+revision_v3.13/           # Current preregistered v3.13 release (1,392 runs, OSF freeze, ontology audits)
 resubmission_2026/        # Archived earlier resubmission suite (10-seed replication, diagnostics, per-run JSONs)
 v16/Windows/              # Archived earlier 174-configuration Windows suite
 run_code/                 # Earlier core model, training, and dataset loader modules

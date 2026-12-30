@@ -9,7 +9,7 @@ This Creative Commons Attribution 4.0 International (CC BY 4.0) license applies
 to the non-code data, ontology tables, and audit artifacts released in this
 repository, specifically:
   - Signed ontology edge lists and tables (revision_v3.13/ontology_and_audits/
-    ontology_edges.json, ontology_edges.csv, and Online_Appendix_A_63_TCM_Pairs.{tex,pdf});
+    ontology_edges.json, ontology_edges.csv, and Online_Appendix_A_63_TCM_Pairs.pdf);
   - Coverage, span-length, MDE/TOST, and geometry audit artifacts
     (revision_v3.13/ontology_and_audits/*.json);
   - Per-run evaluation logs and aggregate analysis tables

@@ -63,8 +63,7 @@ revision_v3.13/
     ├── README.md                  # Table-to-JSON mapping (clean v3.13 audits vs. archived legacy_round1/)
     ├── ontology_edges.json        # Machine-readable signed ontology edges across Law, Medical, and TCM (80 edges)
     ├── ontology_edges.csv         # Flat CSV table of all 80 type-layer and instance-layer edges
-    ├── Online_Appendix_A_63_TCM_Pairs.tex  # LaTeX source of all 63 TCM ME pairs + Section A4 provenance note
-    ├── Online_Appendix_A_63_TCM_Pairs.pdf  # Compiled companion PDF of Online Appendix A
+    ├── Online_Appendix_A_63_TCM_Pairs.pdf  # Online Appendix A (all 63 TCM ME pairs + Section A4 provenance note)
     ├── audit_v313.py              # Zero-GPU script regenerating all four clean v3.13 audit JSONs
     ├── me_coverage_audit.json     # Clean v3.13 ME coverage, unique anchors, both-endpoints pairs & co-occurrence (Table II)
     ├── span_length_audit.json     # Clean v3.13 widths (>10/>15/>20/>25), reachability & flat-BIO ceilings (Tables II & IV)

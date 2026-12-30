@@ -25,7 +25,7 @@ python3 revision_v3.13/ontology_and_audits/audit_v313.py --data-dir /path/to/cle
 ## 2. Standalone Ontology Edge Tables and Online Appendix A
 
 - `ontology_edges.json` & `ontology_edges.csv`: Machine-readable lists of all 80 injected edges across Law (3 type-level ME + 2 attractive `related-to`), Medical (8 instance-level drug–drug ME + 2 `related-to`), and TCM (63 instance-level herb ME + 2 `related-to`).
-- `Online_Appendix_A_63_TCM_Pairs.tex` & `Online_Appendix_A_63_TCM_Pairs.pdf`: Complete trilingual enumeration (Chinese, Pinyin, Latin pharmaceutical name) of all 63 TCM mutual-exclusion pairs (49 expanded *eighteen incompatibilities* + 14 of 19 *nineteen antagonisms*), including Section A4 (*Source Authority & Provenance Note*, noting the 1993 Pharmacopoeia removal of rhinoceros horn, `犀角`, in pairs 58–60).
+- `Online_Appendix_A_63_TCM_Pairs.pdf`: Complete trilingual enumeration (Chinese, Pinyin, Latin pharmaceutical name) of all 63 TCM mutual-exclusion pairs (49 expanded *eighteen incompatibilities* + 14 of 19 *nineteen antagonisms*), including Section A4 (*Source Authority & Provenance Note*, noting the 1993 Pharmacopoeia removal of rhinoceros horn, `犀角`, in pairs 58–60).
 
 ## 3. Archived Legacy Round-1 Audits (`legacy_round1/`)
 
